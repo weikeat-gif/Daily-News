@@ -1,8 +1,918 @@
 {
-  "generated_at": "2026-11-29T10:48:32+08:00",
+  "generated_at": "2026-11-29T19:29:55+08:00",
   "timezone": "Asia/Kuala_Lumpur",
   "refresh_interval_hours": 4,
   "stories": [
+    {
+      "id": "2026-11-29-south-korea-s-lee-says-north-korea-china-summit-hard-to-predict-though-desirable",
+      "category": "world",
+      "headline": "South Korea's Lee says North Korea-China summit hard to predict, though desirable",
+      "summary": "Key points: President Lee Jae Myung added that South Korea had intelligence suggesting Kim could visit China, but such a trip had not been confirmed.",
+      "why_it_matters": "This is a global or regional development that may affect risk appetite, trade, energy, technology or geopolitics.",
+      "published_at": "2026-11-29T19:03:00+08:00",
+      "source_links": [
+        {
+          "name": "CNA Latest",
+          "url": "https://www.channelnewsasia.com/east-asia/south-korea-lee-jae-myung-north-korea-china-summit-6590556",
+          "publisher_type": "news"
+        },
+        {
+          "name": "X Channel NewsAsia",
+          "url": "https://x.com/ChannelNewsAsia",
+          "publisher_type": "social"
+        },
+        {
+          "name": "Facebook Channel NewsAsia",
+          "url": "https://www.facebook.com/ChannelNewsAsia",
+          "publisher_type": "social"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 4,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-11-29-four-dead-two-missing-as-rains-trigger-landslides-and-floods-in-indonesia-s-centra",
+      "category": "world",
+      "headline": "Four dead, two missing as rains trigger landslides and floods in Indonesia’s Central Java",
+      "summary": "Key points: Torrential rains that recently battered parts of Indonesia’s Central Java province triggered landslide...",
+      "why_it_matters": "This is a global or regional development that may affect risk appetite, trade, energy, technology or geopolitics.",
+      "published_at": "2026-11-29T18:47:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail World",
+          "url": "https://www.malaymail.com/news/world/2026/11/29/four-dead-two-missing-as-rains-trigger-landslides-and-floods-in-indonesias-central-java/245260",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 4,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-11-29-niger-military-government-sanctions-chinese-oil-giant",
+      "category": "markets_investment",
+      "headline": "Niger military government sanctions Chinese oil giant",
+      "summary": "Key points: Niger’s military government has announced sanctions — including the withdrawal of licences — against a...",
+      "why_it_matters": "This can influence markets, currency, rates, corporate earnings or investor positioning.",
+      "published_at": "2026-11-29T18:42:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Money",
+          "url": "https://www.malaymail.com/news/money/2026/11/29/niger-military-government-sanctions-chinese-oil-giant/245259",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 4,
+      "confidence": "verified"
+    },
+    {
+      "id": "2026-11-29-came-for-the-freebies-stayed-for-the-fun-yakin-madani-has-balik-pulau-buzzing-even",
+      "category": "malaysia",
+      "headline": "Came for the freebies, stayed for the fun? Yakin Madani has Balik Pulau buzzing, even in the rain",
+      "summary": "Key points: BALIK PULAU, Nov 29 — The Yakin Madani programme in Penang, which concluded today, drew a positive response from people...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-11-29T18:24:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/11/29/came-for-the-freebies-stayed-for-the-fun-yakin-madani-has-balik-pulau-buzzing-even-in-the-rain/245257",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-11-29-no-stamp-duty-on-routine-purchase-orders-and-quotations-irb-says-after-lim-guan-en",
+      "category": "malaysia",
+      "headline": "No stamp duty on routine purchase orders and quotations, IRB says after Lim Guan Eng calls for its removal",
+      "summary": "Key points: KUALA LUMPUR, Nov 29 — The Inland Revenue Board (IRB) has said purchase orders and quotations issued in the ordinary cou...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-11-29T18:04:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/11/29/no-stamp-duty-on-routine-purchase-orders-and-quotations-irb-says-after-lim-guan-eng-calls-for-its-removal/245256",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-11-29-not-healthy-dap-s-alice-lau-says-29-uncontested-seats-in-sarawak-polls-deprive-630",
+      "category": "malaysia",
+      "headline": "‘Not healthy’: DAP’s Alice Lau says 29 uncontested seats in Sarawak polls deprive 630,000 voters of choice",
+      "summary": "Key points: The 29 uncontested seats in the 13th Sarawak state election have deprived approximately 630,000 voters of...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-11-29T17:26:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/11/29/not-healthy-daps-alice-lau-says-29-uncontested-seats-in-sarawak-polls-deprive-630000-voters-of-choice/245254",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-11-29-as-pkr-amanah-sit-out-sarawak-polls-pakatan-urges-support-for-dap-pbds",
+      "category": "malaysia",
+      "headline": "As PKR, Amanah sit out Sarawak polls, Pakatan urges support for DAP, PBDS",
+      "summary": "Key points: Pakatan Harapan (PH) Sarawak information chief Tay Wei Wei has urged Parti Keadilan Rakyat (PKR) and Part...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-11-29T17:18:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/11/29/as-pkr-amanah-sit-out-sarawak-polls-pakatan-urges-support-for-dap-pbds/245253",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-11-29-father-son-escape-unharmed-after-toyota-hilux-plunges-into-jempol-river",
+      "category": "malaysia",
+      "headline": "Father, son escape unharmed after Toyota Hilux plunges into Jempol river",
+      "summary": "Key points: A father and son escaped unharmed after the Toyota Hilux four-wheel drive (4WD) they were travelling in...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-11-29T17:09:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/11/29/father-son-escape-unharmed-after-toyota-hilux-plunges-into-jempol-river/245252",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-11-29-saudi-led-coalition-warns-civilians-to-leave-yemeni-port-houthis-threaten-retaliat",
+      "category": "malaysia",
+      "headline": "Saudi-led coalition warns civilians to leave Yemeni port, Houthis threaten retaliation",
+      "summary": "Key points: The Saudi-led coalition fighting the Houthis warned civilians to evacuate a Yemeni port today, promptin...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-11-29T17:04:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/11/29/saudi-led-coalition-warns-civilians-to-leave-yemeni-port-houthis-threaten-retaliation/245251",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-11-29-philippines-searching-for-workers-tricked-into-joining-russian-army",
+      "category": "world",
+      "headline": "Philippines searching for workers ‘tricked’ into joining Russian army",
+      "summary": "Key points: The Philippine government said today it is searching for about 30 of its citizens that one senator alle...",
+      "why_it_matters": "This is a global or regional development that may affect risk appetite, trade, energy, technology or geopolitics.",
+      "published_at": "2026-11-29T16:55:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail World",
+          "url": "https://www.malaymail.com/news/world/2026/11/29/philippines-searching-for-workers-tricked-into-joining-russian-army/245249",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 4,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-11-29-no-child-should-be-left-behind-prioritise-emotional-well-being-and-life-skills-not",
+      "category": "malaysia",
+      "headline": "‘No child should be left behind’: Prioritise emotional well-being and life skills, not just grades, says Nancy Shukri",
+      "summary": "Key points: Academic achievement alone cannot build a confident and competitive future generation; children’s emot...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-11-29T16:55:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/11/29/no-child-should-be-left-behind-prioritise-emotional-well-being-and-life-skills-not-just-grades-says-nancy-shukri/245250",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-11-29-nga-kor-ming-ministry-allocates-rm200m-for-public-markets-plus-rm60m-for-markets-a",
+      "category": "markets_investment",
+      "headline": "Nga Kor Ming: Ministry allocates RM200m for public markets, plus RM60m for markets and food courts next year",
+      "summary": "Key points: The Ministry of Housing and Local Government (KPKT) has allocated over RM200 million for the reconstructi...",
+      "why_it_matters": "This can influence markets, currency, rates, corporate earnings or investor positioning.",
+      "published_at": "2026-11-29T16:42:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/11/29/nga-kor-ming-ministry-allocates-rm200m-for-public-markets-plus-rm60m-for-markets-and-food-courts-next-year/245248",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 4,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-11-29-opec-braces-for-difficult-2027-oil-output-talks",
+      "category": "markets_investment",
+      "headline": "Opec+ braces for difficult 2027 oil output talks",
+      "summary": "Key points: Saudi Arabia, Russia and the 19 other Opec+ members will meet online today to set their production quot...",
+      "why_it_matters": "This can influence markets, currency, rates, corporate earnings or investor positioning.",
+      "published_at": "2026-11-29T16:30:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Money",
+          "url": "https://www.malaymail.com/news/money/2026/11/29/opec-braces-for-difficult-2027-oil-output-talks/245247",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 4,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-11-29-ec-over-630-000-sarawak-voters-exempt-from-polling-in-29-unopposed-seats",
+      "category": "malaysia",
+      "headline": "EC: Over 630,000 Sarawak voters exempt from polling in 29 unopposed seats",
+      "summary": "Key points: The 632,149 registered voters in 29 Sarawak state constituencies need not turn out on December 12 for...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-11-29T16:20:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/11/29/ec-over-630000-sarawak-voters-exempt-from-polling-in-29-unopposed-seats/245246",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-11-29-fahmi-sirens-sms-and-mobile-loudspeakers-deployed-as-backup-to-mysiren-in-remote-a",
+      "category": "malaysia",
+      "headline": "Fahmi: Sirens, SMS and mobile loudspeakers deployed as backup to MySiren in remote areas",
+      "summary": "Key points: KUALA LUMPUR, Nov 29 — The government uses sirens, SMS alerts and mobile loudspeakers alongside the National Early Warni...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-11-29T16:12:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/11/29/fahmi-sirens-sms-and-mobile-loudspeakers-deployed-as-backup-to-mysiren-in-remote-areas/245245",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-11-29-report-shuhaily-returns-to-police-force-under-igp-s-office-ends-akps-role",
+      "category": "malaysia",
+      "headline": "Report: Shuhaily returns to police force under IGP’s office, ends AKPS role",
+      "summary": "Key points: KUALA LUMPUR, Nov 29 — Embattled Malaysian Border Control and Protection Agency (AKPS) director-general Datuk Seri Mohd...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-11-29T15:56:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/11/29/report-shuhaily-returns-to-police-force-under-igps-office-ends-akps-role/245244",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-11-29-my-enemies-are-those-who-betray-the-country-pm-slams-use-of-military-assets-for-dr",
+      "category": "malaysia",
+      "headline": "‘My enemies are those who betray the country’: PM slams use of military assets for drug smuggling",
+      "summary": "Key points: GEORGE TOWN, Nov 29 — Using military assets to smuggle drugs is an unacceptable act of betrayal, Prime Minister Datuk Se...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-11-29T15:47:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/11/29/my-enemies-are-those-who-betray-the-country-pm-slams-use-of-military-assets-for-drug-smuggling/245242",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-11-29-spend-one-hour-at-school-anwar-rebuffs-parents-complaints-over-rm200-school-aid",
+      "category": "malaysia",
+      "headline": "‘Spend one hour at school’: Anwar rebuffs parents’ complaints over RM200 school aid",
+      "summary": "Key points: BALIK PULAU, Nov 29 — The decision to require parents to collect the RM200 Early Schooling Aid (BAP) for the 2027 school...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-11-29T15:25:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/11/29/spend-one-hour-at-school-anwar-rebuffs-parents-complaints-over-rm200-school-aid/245240",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-11-29-nancy-shukri-defends-29-unopposed-gps-wins-says-opposition-chose-not-to-contest",
+      "category": "malaysia",
+      "headline": "Nancy Shukri defends 29 unopposed GPS wins, says opposition chose not to contest",
+      "summary": "Key points: The 29 unopposed wins secured by Gabungan Parti Sarawak (GPS) candidates in the 13th Sarawak State Ele...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-11-29T14:55:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/11/29/nancy-shukri-defends-29-unopposed-gps-wins-says-opposition-chose-not-to-contest/245238",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-11-29-muslim-women-were-giving-birth-at-home-to-protect-their-aurat-moh-is-trying-to-cha",
+      "category": "malaysia",
+      "headline": "Muslim women were giving birth at home to protect their ‘aurat’ — MOH is trying to change that",
+      "summary": "Key points: KOTA BHARU, Nov 29 — The Ministry of Health (MOH) has introduced guidelines on protecting patients’ aurat (parts of the...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-11-29T14:29:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/11/29/muslim-women-were-giving-birth-at-home-to-protect-their-aurat-moh-is-trying-to-change-that/245234",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-11-29-govt-studying-flood-aid-mechanism-for-pondok-tahfiz-institutions-says-dpm-zahid",
+      "category": "malaysia",
+      "headline": "Govt studying flood aid mechanism for pondok, tahfiz institutions, says DPM Zahid",
+      "summary": "Key points: KUALA NERUS, Nov 29 — The government is studying a special mechanism to provide flood assistance to pondok schools and t...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-11-29T14:17:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/11/29/govt-studying-flood-aid-mechanism-for-pondok-tahfiz-institutions-says-dpm-zahid/245233",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-11-29-sarawak-polls-two-police-reports-filed-19-permit-applications-received-as-campaign",
+      "category": "malaysia",
+      "headline": "Sarawak polls: Two police reports filed, 19 permit applications received as campaign kicks off",
+      "summary": "Key points: Two police reports were lodged yesterday, on nomination day and the first day of campaigning for the 1...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-11-29T14:06:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/11/29/sarawak-polls-two-police-reports-filed-19-permit-applications-received-as-campaign-kicks-off/245232",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-11-29-anwar-malaysia-must-stay-alert-as-mossad-activity-triples-with-israel-linked-land-",
+      "category": "malaysia",
+      "headline": "Anwar: Malaysia must stay alert as Mossad activity triples, with Israel-linked land buys in Phuket and Bangkok",
+      "summary": "Key points: GEORGE TOWN, Nov 29 — Malaysia must step up its vigilance against Israeli intelligence activities in neighbouring countr...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-11-29T13:59:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/11/29/anwar-malaysia-must-stay-alert-as-mossad-activity-triples-with-israel-linked-land-buys-in-phuket-and-bangkok/245231",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-11-29-dap-pushes-to-synchronise-penang-election-with-ge16-as-federal-polls-loom",
+      "category": "malaysia",
+      "headline": "DAP pushes to synchronise Penang election with GE16 as federal polls loom",
+      "summary": "Key points: GEORGE TOWN, Nov 29 — The DAP central executive committee (CEC) will formally deliberate holding the 16th Penang state e...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-11-29T13:56:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/11/29/dap-pushes-to-synchronise-penang-election-with-ge16-as-federal-polls-loom/245230",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-11-29-metmalaysia-updates-sunday-storm-alert-as-thunderstorms-spread-across-nine-states",
+      "category": "malaysia",
+      "headline": "MetMalaysia updates Sunday storm alert as thunderstorms spread across nine states",
+      "summary": "Key points: KUALA LUMPUR, Nov 29 — The Malaysian Meteorological Department (MetMalaysia) has issued an expanded thunderstorm warning...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-11-29T13:49:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/11/29/metmalaysia-updates-sunday-storm-alert-as-thunderstorms-spread-across-nine-states/245229",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-11-29-anwar-announces-rm30m-for-penang-wakaf-development-420-affordable-homes-and-12-com",
+      "category": "malaysia",
+      "headline": "Anwar announces RM30m for Penang wakaf development; 420 affordable homes and 12 commercial units in the pipeline",
+      "summary": "Key points: GEORGE TOWN, Nov 29 — The management of wakaf institutions must be carried out with integrity, accountability and profes...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-11-29T13:46:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/11/29/anwar-announces-rm30m-for-penang-wakaf-development-420-affordable-homes-and-12-commercial-units-in-the-pipeline/245228",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-11-29-from-startled-to-reassured-malaysians-welcome-mysiren-seen-as-vital-early-warning-",
+      "category": "malaysia",
+      "headline": "From startled to reassured: Malaysians welcome MySiren, seen as vital early warning tool",
+      "summary": "Key points: KUALA LUMPUR, Nov 29 — Members of the public who began receiving emergency notifications during the MySiren National Ear...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-11-29T13:29:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/11/29/from-startled-to-reassured-malaysians-welcome-mysiren-seen-as-vital-early-warning-tool/245226",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-11-29-abang-johari-hopes-gps-can-replicate-uncontested-wins-in-next-general-election",
+      "category": "malaysia",
+      "headline": "Abang Johari hopes GPS can replicate uncontested wins in next general election",
+      "summary": "Key points: Premier Tan Sri Abang Johari Openg has expressed hope that Gabungan Parti Sarawak (GPS) can replicate...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-11-29T13:16:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/11/29/abang-johari-hopes-gps-can-replicate-uncontested-wins-in-next-general-election/245223",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-11-29-health-ministry-urges-staff-to-use-proper-channels-not-social-media-for-complaints",
+      "category": "malaysia",
+      "headline": "Health Ministry urges staff to use proper channels, not social media, for complaints, says deputy D-G",
+      "summary": "Key points: KOTA BHARU, Nov 29 — The Health Ministry has not taken disciplinary action against health workers who used unofficial ch...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-11-29T13:01:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/11/29/health-ministry-urges-staff-to-use-proper-channels-not-social-media-for-complaints-says-deputy-d-g/245220",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-11-29-airstrikes-on-wedding-venue-other-sites-kill-at-least-50-in-myanmar",
+      "category": "world",
+      "headline": "Airstrikes on wedding venue, other sites kill at least 50 in Myanmar",
+      "summary": "Key points: MRAUK U (Myanmar), Nov 29 — The death toll from military airstrikes in Myanmar over the weekend rose to about 50, witnes...",
+      "why_it_matters": "This is a global or regional development that may affect risk appetite, trade, energy, technology or geopolitics.",
+      "published_at": "2026-11-29T12:55:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail World",
+          "url": "https://www.malaymail.com/news/world/2026/11/29/airstrikes-on-wedding-venue-other-sites-kill-at-least-50-in-myanmar/245218",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 4,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-11-29-tens-of-thousands-rally-in-georgia-for-eu",
+      "category": "world",
+      "headline": "Tens of thousands rally in Georgia for EU",
+      "summary": "Key points: TBILISI (Georgia), Nov 29 — Tens of thousands of opposition supporters rallied on Saturday in Georgia, an AFP reporter s...",
+      "why_it_matters": "This is a global or regional development that may affect risk appetite, trade, energy, technology or geopolitics.",
+      "published_at": "2026-11-29T12:55:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail World",
+          "url": "https://www.malaymail.com/news/world/2026/11/29/tens-of-thousands-rally-in-georgia-for-eu/245219",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 4,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-11-29-zambry-warns-against-excessive-entertainment-at-convocations-after-unikl-apology-o",
+      "category": "malaysia",
+      "headline": "Zambry warns against excessive entertainment at convocations after UniKL apology over concert segment",
+      "summary": "Key points: KUALA LUMPUR, Nov 29 — Public and private universities have been reminded not to allow excessive entertainment to detrac...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-11-29T12:45:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/11/29/zambry-warns-against-excessive-entertainment-at-convocations-after-unikl-apology-over-concert-segment/245217",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-11-29-agriculture-ministry-fama-to-address-high-chicken-egg-and-meat-prices-in-sarawak-s",
+      "category": "malaysia",
+      "headline": "Agriculture Ministry, Fama to address high chicken, egg and meat prices in Sarawak, says Mat Sabu",
+      "summary": "Key points: The Ministry of Agriculture and Food Security will work with the Sarawak government through the Federal A...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-11-29T12:27:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/11/29/agriculture-ministry-fama-to-address-high-chicken-egg-and-meat-prices-in-sarawak-says-mat-sabu/245215",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-11-29-protesters-police-injured-in-clashes-at-banquet-financed-by-french-tycoon",
+      "category": "world",
+      "headline": "Protesters, police injured in clashes at banquet financed by French tycoon",
+      "summary": "Key points: BIARRITZ (France), Nov 29 — Clashes broke out yesterday between police and antifascist protesters against a banquet fina...",
+      "why_it_matters": "This is a global or regional development that may affect risk appetite, trade, energy, technology or geopolitics.",
+      "published_at": "2026-11-29T12:25:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail World",
+          "url": "https://www.malaymail.com/news/world/2026/11/29/protesters-police-injured-in-clashes-at-banquet-financed-by-french-tycoon/245213",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 4,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-11-29-fahmi-nationwide-mysiren-test-a-success-alerts-reached-phones-almost-simultaneousl",
+      "category": "malaysia",
+      "headline": "Fahmi: Nationwide MySiren test a success, alerts reached phones almost simultaneously",
+      "summary": "Key points: Test alerts from the National Early Warning System (MySiren) reached mobile phones almost simultaneous...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-11-29T12:19:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/11/29/fahmi-nationwide-mysiren-test-a-success-alerts-reached-phones-almost-simultaneously/245211",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-11-29-sabah-east-coast-power-outages-residents-call-for-generators-at-rural-clinics-to-k",
+      "category": "malaysia",
+      "headline": "Sabah east coast power outages: Residents call for generators at rural clinics to keep vaccines, medicines cold",
+      "summary": "Key points: Residents here have urged the Ministry of Health to deploy generators to rural health clinics on Sabah’s...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-11-29T12:03:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/11/29/sabah-east-coast-power-outages-residents-call-for-generators-at-rural-clinics-to-keep-vaccines-medicines-cold/245209",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-11-29-after-pac-report-higher-education-ministry-says-rm225m-in-research-funds-not-missi",
+      "category": "malaysia",
+      "headline": "After PAC report, Higher Education Ministry says RM225m in research funds not missing, just unspent",
+      "summary": "Key points: The Higher Education Ministry said the RM225 million in research funds was the accumulated unspent b...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-11-29T11:44:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/11/29/after-pac-report-higher-education-ministry-says-rm225m-in-research-funds-not-missing-just-unspent/245206",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-11-29-kulim-police-corporal-charged-over-viral-video-of-man-pulled-off-motorcycle-steppe",
+      "category": "malaysia",
+      "headline": "Kulim police corporal charged over viral video of man pulled off motorcycle, stepped on during patrol",
+      "summary": "Key points: A police corporal pleaded not guilty in the Magistrate’s Court here today to a charge of causing hurt to...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-11-29T11:18:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/11/29/kulim-police-corporal-charged-over-viral-video-of-man-pulled-off-motorcycle-stepped-on-during-patrol/245204",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-11-29-did-your-phone-sound-an-alarm-mysiren-completes-first-nationwide-emergency-test",
+      "category": "malaysia",
+      "headline": "Did your phone sound an alarm? MySiren completes first nationwide emergency test",
+      "summary": "Key points: KUALA LUMPUR, Nov 29 — Malaysia’s National Early Warning System (MySiren) carried out its first nationwide test today.",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-11-29T11:12:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/11/29/did-your-phone-sound-an-alarm-mysiren-completes-first-nationwide-emergency-test/245203",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-11-29-eisenkot-and-netanyahu-to-hold-coalition-talks-today-after-rotating-pm-offer",
+      "category": "world",
+      "headline": "Eisenkot and Netanyahu to hold coalition talks today after rotating PM offer",
+      "summary": "Key points: Israeli caretaker prime minister Benjamin Netanyahu and his rival Gadi Eisenkot will meet this morni...",
+      "why_it_matters": "This is a global or regional development that may affect risk appetite, trade, energy, technology or geopolitics.",
+      "published_at": "2026-11-29T11:10:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail World",
+          "url": "https://www.malaymail.com/news/world/2026/11/29/eisenkot-and-netanyahu-to-hold-coalition-talks-today-after-rotating-pm-offer/245202",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 4,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-11-29-payung-mahkota-selangor-bernama-tv-to-air-documentary-on-selangor-sultan-s-silver-",
+      "category": "malaysia",
+      "headline": "‘Payung Mahkota Selangor’: Bernama TV to air documentary on Selangor Sultan’s silver jubilee",
+      "summary": "Key points: KUALA LUMPUR, Nov 29 — Bernama TV will air a special documentary titled Payung Mahkota Selangor: 25 Tahun di Singgahsana...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-11-29T11:06:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/11/29/payung-mahkota-selangor-bernama-tv-to-air-documentary-on-selangor-sultans-silver-jubilee/245201",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-11-29-metmalaysia-flags-thunderstorms-in-selangor-and-sarawak",
+      "category": "malaysia",
+      "headline": "MetMalaysia flags thunderstorms in Selangor and Sarawak",
+      "summary": "Key points: KUALA LUMPUR, Nov 29 — The Malaysian Meteorological Department (MetMalaysia) has issued a morning thunderstorm advisory...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-11-29T11:01:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/11/29/metmalaysia-flags-thunderstorms-in-selangor-and-sarawak/245200",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-11-29-madani-govt-firm-about-prioritising-rakyat-s-well-being-with-rm55-4b-subsidies-and",
+      "category": "malaysia",
+      "headline": "Madani govt firm about prioritising rakyat’s well-being with RM55.4b subsidies and 5.5pc GDP growth",
+      "summary": "Key points: KUALA LUMPUR, Nov 29 — Consumption expenditure, as evidenced by consumer spending among Malaysians, is brisk and vibrant...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-11-29T10:54:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/11/29/madani-govt-firm-about-prioritising-rakyats-well-being-with-rm554b-subsidies-and-55pc-gdp-growth/245199",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-11-29-un-rapporteur-arrives-in-mexico-after-being-barred-from-costa-rica",
+      "category": "world",
+      "headline": "UN rapporteur arrives in Mexico after being barred from Costa Rica",
+      "summary": "Key points: MEXICO CITY, Nov 29 — The UN special rapporteur on Palestinian rights arrived in Mexico today after the US-aligned gover...",
+      "why_it_matters": "This is a global or regional development that may affect risk appetite, trade, energy, technology or geopolitics.",
+      "published_at": "2026-11-29T10:52:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail World",
+          "url": "https://www.malaymail.com/news/world/2026/11/29/un-rapporteur-arrives-in-mexico-after-being-barred-from-costa-rica/245198",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 4,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-11-29-spot-the-scam-stop-the-scam-say-no-to-scam-over-780-join-ssm-nsrc-public-awareness",
+      "category": "malaysia",
+      "headline": "‘Spot The Scam, Stop The Scam, Say No To Scam’: Over 780 join SSM-NSRC public awareness day",
+      "summary": "Key points: KUALA LUMPUR, Nov 29 — More than 780 participants took part in the Scam Alert Day SSM X NSRC programme organised by the...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-11-29T10:47:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/11/29/spot-the-scam-stop-the-scam-say-no-to-scam-over-780-join-ssm-nsrc-public-awareness-day/245197",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
     {
       "id": "2026-11-29-scrap-stamp-duty-on-purchase-orders-guan-eng-tells-putrajaya",
       "category": "malaysia",
@@ -81,36 +991,6 @@
         "latest update"
       ],
       "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-11-29-so-happy-meet-the-5-year-old-traditional-martial-art-star-who-charmed-indonesia-s-",
-      "category": "markets_investment",
-      "headline": "‘So happy’: Meet the 5-year-old traditional martial art star who charmed Indonesia's President Prabowo",
-      "summary": "Key points: The father of young pencak silat star Ujang Zhafran shares the story of his son’s talent and the medical condition affecting his growth, after a video went viral of the little boy sitting with Indonesian President Prabowo Subianto at the National Teachers’ Day...",
-      "why_it_matters": "This can influence markets, currency, rates, corporate earnings or investor positioning.",
-      "published_at": "2026-11-29T10:00:00+08:00",
-      "source_links": [
-        {
-          "name": "CNA Latest",
-          "url": "https://www.channelnewsasia.com/asia/ujang-zhafran-pencak-silat-prabowo-6589276",
-          "publisher_type": "news"
-        },
-        {
-          "name": "X Channel NewsAsia",
-          "url": "https://x.com/ChannelNewsAsia",
-          "publisher_type": "social"
-        },
-        {
-          "name": "Facebook Channel NewsAsia",
-          "url": "https://www.facebook.com/ChannelNewsAsia",
-          "publisher_type": "social"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 4,
       "confidence": "reported_unconfirmed"
     },
     {
@@ -335,902 +1215,6 @@
           "name": "Facebook BERNAMA",
           "url": "https://www.facebook.com/BernamaTV",
           "publisher_type": "social"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-11-29-heading-to-ipoh-festival-2026-here-s-your-guide-to-getting-there-and-exploring-old",
-      "category": "malaysia",
-      "headline": "Heading to Ipoh Festival 2026? Here’s your guide to getting there and exploring Old Town",
-      "summary": "Key points: For visitors travelling from Kuala Lumpur and Penang to the inaugural Ipoh Festival, here are some option...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-11-29T07:00:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/11/29/heading-to-ipoh-festival-2026-heres-your-guide-to-getting-there-and-exploring-old-town/245119",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-11-29-goodbye-seven-hour-drive-ecrl-promises-four-hour-gombak-kota-bharu-ride-from-dec-1",
-      "category": "malaysia",
-      "headline": "Goodbye seven-hour drive? ECRL promises four-hour Gombak–Kota Bharu ride from Dec 12",
-      "summary": "Key points: KUALA LUMPUR, Nov 29 — Travelling to the East Coast, particularly Kelantan, by road often means spending seven hours or...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-11-29T07:00:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/11/29/goodbye-seven-hour-drive-ecrl-promises-four-hour-gombakkota-bharu-ride-from-dec-12/245082",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-11-28-bursa-bull-charge-x-the-edge-kl-rat-race-raises-over-rm1-5m-for-inclusion-and-educ",
-      "category": "markets_investment",
-      "headline": "Bursa Bull Charge x The Edge KL Rat Race raises over RM1.5m for inclusion and education - The Edge Malaysia",
-      "summary": "Key points: Bursa Bull Charge x The Edge KL Rat Race raises over RM1.5m for inclusion and education The Edge Malaysia",
-      "why_it_matters": "This can influence markets, currency, rates, corporate earnings or investor positioning.",
-      "published_at": "2026-11-28T23:18:59+08:00",
-      "source_links": [
-        {
-          "name": "The Edge Malaysia via Google News",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1BVjJHd2wweGtMVHpWNUZqNHVERlFPT0VKVGpOMV91WXVkVEExODFNWXBnUVB1dFBWUnBlOWVWdVZfSndLVG92ZjVrNE13Mm9B?oc=5",
-          "publisher_type": "news"
-        },
-        {
-          "name": "X The Edge Malaysia",
-          "url": "https://x.com/theedgemalaysia",
-          "publisher_type": "social"
-        },
-        {
-          "name": "Facebook The Edge Malaysia",
-          "url": "https://www.facebook.com/theedgemalaysia",
-          "publisher_type": "social"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 4,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-11-28-bursa-malaysia-braces-for-data-heavy-week-eyes-year-end-buying",
-      "category": "markets_investment",
-      "headline": "Bursa Malaysia braces for data-heavy week, eyes year-end buying",
-      "summary": "Key points: KUALA LUMPUR, Nov 28 — Bursa Malaysia is expected to trade cautiously next week, with investors likely watching China’s...",
-      "why_it_matters": "This can influence markets, currency, rates, corporate earnings or investor positioning.",
-      "published_at": "2026-11-28T21:00:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Money",
-          "url": "https://www.malaymail.com/news/money/2026/11/28/bursa-malaysia-braces-for-data-heavy-week-eyes-year-end-buying/245093",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "malaysia",
-        "kuala lumpur",
-        "bursa",
-        "china"
-      ],
-      "importance": 4,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-11-28-ringgit-faces-limited-upside-in-week-ahead-on-hawkish-fed-bets",
-      "category": "markets_investment",
-      "headline": "Ringgit faces limited upside in week ahead on hawkish Fed bets",
-      "summary": "Key points: KUALA LUMPUR, Nov 28 — The ringgit is expected to remain soft against the US dollar next week, as the greenback continue...",
-      "why_it_matters": "This can influence markets, currency, rates, corporate earnings or investor positioning.",
-      "published_at": "2026-11-28T21:00:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Money",
-          "url": "https://www.malaymail.com/news/money/2026/11/28/ringgit-faces-limited-upside-in-week-ahead-on-hawkish-fed-bets/245092",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 4,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-11-28-maritime-network-calls-for-tougher-port-enforcement-stricter-cargo-checks",
-      "category": "malaysia",
-      "headline": "Maritime Network calls for tougher port enforcement, stricter cargo checks",
-      "summary": "Key points: KUALA LUMPUR, Nov 28 — Unclear rules and inconsistent enforcement in the maritime industry could put businesses at risk...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-11-28T20:43:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Money",
-          "url": "https://www.malaymail.com/news/money/2026/11/28/maritime-network-calls-for-tougher-port-enforcement-stricter-cargo-checks/245174",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-11-28-kl-flash-floods-motorist-rescued-from-trapped-car-another-vehicle-swept-into-river",
-      "category": "malaysia",
-      "headline": "KL flash floods: Motorist rescued from trapped car, another vehicle swept into river",
-      "summary": "Key points: KUALA LUMPUR, Nov 28 — Several areas in the capital, including Sentul, Setapak and Kampung Baru, were hit by flash flood...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-11-28T20:16:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/11/28/kl-flash-floods-motorist-rescued-from-trapped-car-another-vehicle-swept-into-river/245173",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-11-28-china-critic-puma-shen-concedes-defeat-in-taipei-mayor-election",
-      "category": "world",
-      "headline": "China critic Puma Shen concedes defeat in Taipei mayor election",
-      "summary": "Key points: China critic Puma Shen conceded defeat in the race for Taipei mayor today, handing victory to his rival...",
-      "why_it_matters": "This is a global or regional development that may affect risk appetite, trade, energy, technology or geopolitics.",
-      "published_at": "2026-11-28T20:13:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail World",
-          "url": "https://www.malaymail.com/news/world/2026/11/28/china-critic-puma-shen-concedes-defeat-in-taipei-mayor-election/245172",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 4,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-11-28-jainj-dismisses-viral-claim-that-muslim-couples-in-johor-must-pass-exam-to-get-mar",
-      "category": "malaysia",
-      "headline": "JAINJ dismisses viral claim that Muslim couples in Johor must pass exam to get marriage certificates",
-      "summary": "Key points: JOHOR BAHRU, Nov 28 — The Johor Islamic Religious Department (JAINJ) has denied claims that participants of Islamic pre-...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-11-28T20:08:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/11/28/jainj-dismisses-viral-claim-that-muslim-couples-in-johor-must-pass-exam-to-get-marriage-certificates/245171",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-11-28-azmin-calls-for-new-bersatu-alliance-within-a-year-says-no-agreement-with-pakatan",
-      "category": "malaysia",
-      "headline": "Azmin calls for new Bersatu alliance within a year, says no agreement with Pakatan",
-      "summary": "Key points: KUALA LUMPUR, Nov 28 — Bersatu secretary-general Datuk Seri Azmin Ali has urged the party’s leadership to pursue a new p...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-11-28T19:52:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/11/28/azmin-calls-for-new-bersatu-alliance-within-a-year-says-no-agreement-with-pakatan/245170",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-11-28-myanmar-military-airstrike-hits-wedding-house-witness-says-up-to-17-killed",
-      "category": "world",
-      "headline": "Myanmar military airstrike hits wedding house, witness says up to 17 killed",
-      "summary": "Key points: DEMOSO (Myanmar), Nov 28 — A Myanmar military airstrike hit a wedding house in a conflict area today, a witness said, wi...",
-      "why_it_matters": "This is a global or regional development that may affect risk appetite, trade, energy, technology or geopolitics.",
-      "published_at": "2026-11-28T19:41:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail World",
-          "url": "https://www.malaymail.com/news/world/2026/11/28/myanmar-military-airstrike-hits-wedding-house-witness-says-up-to-17-killed/245169",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 4,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-11-28-explosives-for-mining-accidentally-detonate-near-afghan-school-killing-seven-and-i",
-      "category": "world",
-      "headline": "Explosives for mining accidentally detonate near Afghan school, killing seven and injuring almost 100",
-      "summary": "Key points: ASADABAD (Afghanistan), Nov 28 — An accidental explosion today near a school in Afghanistan’s eastern Kunar province kil...",
-      "why_it_matters": "This is a global or regional development that may affect risk appetite, trade, energy, technology or geopolitics.",
-      "published_at": "2026-11-28T19:33:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail World",
-          "url": "https://www.malaymail.com/news/world/2026/11/28/explosives-for-mining-accidentally-detonate-near-afghan-school-killing-seven-and-injuring-almost-100/245168",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 4,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-11-28-sarawak-polls-uggah-returned-unopposed-in-bukit-saban-pledges-to-intensify-develop",
-      "category": "malaysia",
-      "headline": "Sarawak polls: Uggah returned unopposed in Bukit Saban, pledges to intensify development",
-      "summary": "Key points: Caretaker Sarawak Deputy Premier Datuk Amar Douglas Uggah Embas has retained the Bukit Saban seat after...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-11-28T19:23:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/11/28/sarawak-polls-uggah-returned-unopposed-in-bukit-saban-pledges-to-intensify-development/245167",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-11-28-zahid-calls-for-higher-orang-asli-civil-service-recruitment-quota-more-leadership-",
-      "category": "malaysia",
-      "headline": "Zahid calls for higher Orang Asli civil service recruitment quota, more leadership opportunities",
-      "summary": "Key points: The Public Services Commission (PSC) should consider increasing the recruitment quota for the Orang...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-11-28T19:17:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/11/28/zahid-calls-for-higher-orang-asli-civil-service-recruitment-quota-more-leadership-opportunities/245166",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-11-28-sabah-east-coast-power-supply-improving-full-grid-restoration-targeted-by-dec-2-sa",
-      "category": "malaysia",
-      "headline": "Sabah east coast power supply improving, full grid restoration targeted by Dec 2, says Hajiji",
-      "summary": "Key points: KOTA KINABALU, Nov 28 — The Sabah state government has intensified efforts to restore electricity supply to the state’s...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-11-28T19:12:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/11/28/sabah-east-coast-power-supply-improving-full-grid-restoration-targeted-by-dec-2-says-hajiji/245165",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-11-28-kota-bharu-by-train-for-free-eager-travellers-snap-up-ecrl-trial-seats-at-yakin-ma",
-      "category": "malaysia",
-      "headline": "Kota Bharu by train, for free: Eager travellers snap up ECRL trial seats at Yakin Madani in Negeri Sembilan",
-      "summary": "Key points: Visitors to the Yakin Madani Negeri Sembilan edition are snapping up free seats to experience the Eas...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-11-28T19:05:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/11/28/kota-bharu-by-train-for-free-eager-travellers-snap-up-ecrl-trial-seats-at-yakin-madani-in-negeri-sembilan/245164",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-11-28-brain-of-borneo-hajiji-wants-ums-to-drive-sabah-s-future-through-research-innovati",
-      "category": "malaysia",
-      "headline": "‘Brain of Borneo’: Hajiji wants UMS to drive Sabah’s future through research, innovation",
-      "summary": "Key points: KOTA KINABALU, Nov 28 — Sabah Chief Minister Datuk Seri Hajiji Noor has urged Universiti Malaysia Sabah (UMS) to continu...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-11-28T18:54:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/11/28/brain-of-borneo-hajiji-wants-ums-to-drive-sabahs-future-through-research-innovation/245163",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-11-28-michelle-yeoh-lee-chong-wei-and-siti-nurhaliza-to-lead-star-studded-kl-new-year-pa",
-      "category": "malaysia",
-      "headline": "Michelle Yeoh, Lee Chong Wei and Siti Nurhaliza to lead star-studded KL New Year parade on Jan 2",
-      "summary": "Key points: KUALA LUMPUR, Nov 28 — Oscar-winning actress Tan Sri Michelle Yeoh and national badminton legend Datuk Seri Lee Chong We...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-11-28T18:50:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/11/28/michelle-yeoh-lee-chong-wei-and-siti-nurhaliza-to-lead-star-studded-kl-new-year-parade-on-jan-2/245161",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-11-28-cutting-chickens-in-the-dark-throwing-away-coconuts-tawau-traders-count-cost-of-sa",
-      "category": "malaysia",
-      "headline": "Cutting chickens in the dark, throwing away coconuts: Tawau traders count cost of Sabah blackout",
-      "summary": "Key points: Unexpected power disruptions since Thursday have disrupted business operations and affected the daily in...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-11-28T18:28:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/11/28/cutting-chickens-in-the-dark-throwing-away-coconuts-tawau-traders-count-cost-of-sabah-blackout/245159",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-11-28-unikl-apologises-over-concert-style-convocation-after-mara-chairman-s-rebuke",
-      "category": "malaysia",
-      "headline": "UniKL apologises over concert-style convocation after MARA chairman’s rebuke",
-      "summary": "Key points: KUALA LUMPUR, Nov 28 — Universiti Kuala Lumpur (UniKL) has apologised over a concert-style entertainment segment at its...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-11-28T18:21:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/11/28/unikl-apologises-over-concert-style-convocation-after-mara-chairmans-rebuke/245157",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-11-28-floodwaters-linger-but-evacuee-numbers-drop-in-selangor-and-perak",
-      "category": "malaysia",
-      "headline": "Floodwaters linger, but evacuee numbers drop in Selangor and Perak",
-      "summary": "Key points: KUALA LUMPUR, Nov 28 — The number of flood evacuees housed at temporary relief centres (PPS) in Selangor and Perak conti...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-11-28T18:15:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/11/28/floodwaters-linger-but-evacuee-numbers-drop-in-selangor-and-perak/245156",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-11-28-sarawak-polls-winning-was-the-easy-part-abang-johari-tells-gps-to-deliver-after-29",
-      "category": "malaysia",
-      "headline": "Sarawak polls: Winning was the easy part? Abang Johari tells GPS to deliver after 29 walkovers",
-      "summary": "Key points: Gabungan Parti Sarawak (GPS) must work harder to deliver on the people’s expectations following its uno...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-11-28T18:09:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/11/28/sarawak-polls-winning-was-the-easy-part-abang-johari-tells-gps-to-deliver-after-29-walkovers/245154",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-11-28-metmalaysia-warns-of-heavy-rain-strong-winds-in-seven-states-until-9pm",
-      "category": "malaysia",
-      "headline": "MetMalaysia warns of heavy rain, strong winds in seven states until 9pm",
-      "summary": "Key points: KUALA LUMPUR, Nov 28 — Thunderstorms, heavy rain and strong winds are set to lash several areas in Perak, Pahang, Selang...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-11-28T18:03:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/11/28/metmalaysia-warns-of-heavy-rain-strong-winds-in-seven-states-until-9pm/245153",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-11-28-doctors-without-borders-says-israel-hit-marked-clinic-in-gaza-killing-two-staff-wh",
-      "category": "world",
-      "headline": "Doctors Without Borders says Israel hit marked clinic in Gaza, killing two staff; WHO chief slams ‘outrageous’ attack",
-      "summary": "Key points: GAZA CITY, Nov 28 — Doctors Without Borders (MSF) voiced outrage today after an Israeli strike killed two staff members...",
-      "why_it_matters": "This is a global or regional development that may affect risk appetite, trade, energy, technology or geopolitics.",
-      "published_at": "2026-11-28T17:51:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail World",
-          "url": "https://www.malaymail.com/news/world/2026/11/28/doctors-without-borders-says-israel-hit-marked-clinic-in-gaza-killing-two-staff-who-chief-slams-outrageous-attack/245150",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 4,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-11-28-no-government-is-perfect-dap-s-violet-yong-calls-for-stronger-opposition-after-gps",
-      "category": "malaysia",
-      "headline": "‘No government is perfect’: DAP’s Violet Yong calls for stronger Opposition after GPS wins 29 seats unopposed",
-      "summary": "Key points: Pending Democratic Action Party (DAP) candidate Violet Yong has called for a stronger party presence i...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-11-28T17:44:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/11/28/no-government-is-perfect-daps-violet-yong-calls-for-stronger-opposition-after-gps-wins-29-seats-unopposed/245146",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "verified"
-    },
-    {
-      "id": "2026-11-28-civil-defence-force-deploys-nearly-13-000-personnel-and-over-1-000-assets-for-mons",
-      "category": "malaysia",
-      "headline": "Civil Defence Force deploys nearly 13,000 personnel and over 1,000 assets for monsoon prep",
-      "summary": "Key points: The Civil Defence Force (APM) will pool its assets with those of its strategic partners, including the...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-11-28T17:42:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/11/28/civil-defence-force-deploys-nearly-13000-personnel-and-over-1000-assets-for-monsoon-prep/245145",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-11-28-zahid-wants-mic-to-win-five-seats-in-ge16-hints-at-vigneswaran-contesting-segamat",
-      "category": "malaysia",
-      "headline": "Zahid wants MIC to win five seats in GE16, hints at Vigneswaran contesting Segamat",
-      "summary": "Key points: JOHOR BAHRU, Nov 28 — Barisan Nasional (BN) chairman Datuk Seri Ahmad Zahid Hamidi wants MIC to win at least five parlia...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-11-28T17:37:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/11/28/zahid-wants-mic-to-win-five-seats-in-ge16-hints-at-vigneswaran-contesting-segamat/245143",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-11-28-drug-smuggling-cases-do-not-define-malaysia-s-security-home-minister-says-after-co",
-      "category": "malaysia",
-      "headline": "Drug smuggling cases do not define Malaysia’s security, home minister says after comparisons with Colombia",
-      "summary": "Key points: Malaysia should not be compared to Colombia, Home Minister Datuk Seri Saifuddin Nasution Ismail said to...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-11-28T17:33:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/11/28/drug-smuggling-cases-do-not-define-malaysias-security-home-minister-says-after-comparisons-with-colombia/245141",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-11-28-sarawak-polls-five-gps-women-win-unopposed-but-overall-women-candidates-drop-68pc",
-      "category": "malaysia",
-      "headline": "Sarawak polls: Five GPS women win unopposed, but overall women candidates drop 68pc",
-      "summary": "Key points: The number of women candidates in the 13th Sarawak State Election has dropped by 68 per cent to 14, co...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-11-28T17:32:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/11/28/sarawak-polls-five-gps-women-win-unopposed-but-overall-women-candidates-drop-68pc/245140",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-11-28-houthi-missile-targeting-riyadh-intercepted-says-saudi-coalition",
-      "category": "world",
-      "headline": "Houthi missile targeting Riyadh intercepted, says Saudi coalition",
-      "summary": "Key points: Saudi Arabia said today it shot down a cruise missile targeting the capital Riyadh, after Houthi media...",
-      "why_it_matters": "This is a global or regional development that may affect risk appetite, trade, energy, technology or geopolitics.",
-      "published_at": "2026-11-28T17:26:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail World",
-          "url": "https://www.malaymail.com/news/world/2026/11/28/houthi-missile-targeting-riyadh-intercepted-says-saudi-coalition/245138",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 4,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-11-28-learn-to-save-anwar-says-financial-literacy-for-malaysian-children-must-start-youn",
-      "category": "malaysia",
-      "headline": "‘Learn to save’: Anwar says financial literacy for Malaysian children must start young to avoid adult spendthrifts",
-      "summary": "Key points: KUALA LUMPUR, Nov 28 — The culture of saving and financial literacy needs to be nurtured from a young age to produce a g...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-11-28T17:21:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/11/28/learn-to-save-anwar-says-financial-literacy-for-malaysian-children-must-start-young-to-avoid-adult-spendthrifts/245135",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "malaysia",
-        "kuala lumpur",
-        "anwar",
-        "war"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-11-28-home-minister-cabinet-agrees-to-extend-security-controls-to-rmaf-bases-after-drug-",
-      "category": "malaysia",
-      "headline": "Home minister: Cabinet agrees to extend security controls to RMAF bases after drug smuggling case",
-      "summary": "Key points: Cross-border drug smuggling using military assets has prompted the Cabinet to agree to tighten security...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-11-28T17:15:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/11/28/home-minister-cabinet-agrees-to-extend-security-controls-to-rmaf-bases-after-drug-smuggling-case/245134",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-11-28-wingtip-collision-grounds-two-american-airlines-jets-at-reagan-national",
-      "category": "world",
-      "headline": "Wingtip collision grounds two American Airlines jets at Reagan National",
-      "summary": "Key points: The wingtips of two American Airlines aircraft struck each other Friday evening while taxiing on the...",
-      "why_it_matters": "This is a global or regional development that may affect risk appetite, trade, energy, technology or geopolitics.",
-      "published_at": "2026-11-28T17:15:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail World",
-          "url": "https://www.malaymail.com/news/world/2026/11/28/wingtip-collision-grounds-two-american-airlines-jets-at-reagan-national/245133",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 4,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-11-28-uk-and-eu-seek-compromise-on-student-fees-as-broader-deals-hang-in-balance",
-      "category": "world",
-      "headline": "UK and EU seek compromise on student fees as broader deals hang in balance",
-      "summary": "Key points: Britain and the European Union are haggling over tuition fees as part of a post-Brexit reset of relatio...",
-      "why_it_matters": "This is a global or regional development that may affect risk appetite, trade, energy, technology or geopolitics.",
-      "published_at": "2026-11-28T16:51:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail World",
-          "url": "https://www.malaymail.com/news/world/2026/11/28/uk-and-eu-seek-compromise-on-student-fees-as-broader-deals-hang-in-balance/245131",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 4,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-11-28-water-almost-to-the-brim-at-masjid-jamek-as-heavy-rain-floods-parts-of-kl",
-      "category": "malaysia",
-      "headline": "Water almost to the brim at Masjid Jamek as heavy rain floods parts of KL",
-      "summary": "Key points: KUALA LUMPUR, Nov 28 — Heavy rain triggered flash floods in several parts of the Klang Valley this afternoon, including...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-11-28T16:47:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/11/28/water-almost-to-the-brim-at-masjid-jamek-as-heavy-rain-floods-parts-of-kl/245130",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-11-28-ballot-counting-starts-in-nail-biting-race-for-taipei-mayor",
-      "category": "world",
-      "headline": "Ballot counting starts in nail-biting race for Taipei mayor",
-      "summary": "Key points: Vote counting got underway in a nail-biting race for the mayor of Taiwan’s capital, as polling stations...",
-      "why_it_matters": "This is a global or regional development that may affect risk appetite, trade, energy, technology or geopolitics.",
-      "published_at": "2026-11-28T16:20:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail World",
-          "url": "https://www.malaymail.com/news/world/2026/11/28/ballot-counting-starts-in-nail-biting-race-for-taipei-mayor/245126",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 4,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-11-28-every-hour-is-very-meaningful-anwar-presses-sabah-electricity-to-speed-up-its-fix-",
-      "category": "malaysia",
-      "headline": "‘Every hour is very meaningful’: Anwar presses Sabah Electricity to speed up its fix as outage enters third day",
-      "summary": "Key points: KUALA LUMPUR, Nov 28 — Prime Minister Datuk Seri Anwar Ibrahim today called on Sabah Electricity to beat its own deadlin...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-11-28T16:10:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/11/28/every-hour-is-very-meaningful-anwar-presses-sabah-electricity-to-speed-up-its-fix-as-outage-enters-third-day/245124",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-11-28-enough-laws-already-to-protect-3r-so-why-keep-sedition-act-gobind-pitches-national",
-      "category": "malaysia",
-      "headline": "Enough laws already to protect 3R, so why keep Sedition Act? Gobind pitches National Harmony Act as replacement",
-      "summary": "Key points: KUALA LUMPUR, Nov 28 — DAP today renewed its push to scrap the Sedition Act, this time offering a replacement: a Nationa...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-11-28T15:57:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/11/28/enough-laws-already-to-protect-3r-so-why-keep-sedition-act-gobind-pitches-national-harmony-act-as-replacement/245123",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-11-28-don-t-be-alarmed-mysiren-to-undergo-nationwide-test-tomorrow-to-familiarise-public",
-      "category": "malaysia",
-      "headline": "Don’t be alarmed: MySiren to undergo nationwide test tomorrow to familiarise public with alert sound",
-      "summary": "Key points: KUALA LUMPUR, Nov 28 — The National Early Warning System (MySiren) will undergo a simultaneous nationwide test from 10.1...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-11-28T15:47:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/11/28/dont-be-alarmed-mysiren-to-undergo-nationwide-test-tomorrow-to-familiarise-public-with-alert-sound/245122",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-11-28-fahmi-4-700-creative-industry-practitioners-veteran-artistes-benefit-from-perkeso-",
-      "category": "malaysia",
-      "headline": "Fahmi: 4,700 creative industry practitioners, veteran artistes benefit from Perkeso social protection",
-      "summary": "Key points: KUALA LUMPUR, Nov 28 — A total of 4,700 creative industry practitioners, including 200 veteran artistes, have benefited...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-11-28T15:41:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/11/28/fahmi-4700-creative-industry-practitioners-veteran-artistes-benefit-from-perkeso-social-protection/245121",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-11-28-mastermind-known-not-nabbed-home-minister-says-air-force-drug-ring-boss-gave-cops-",
-      "category": "malaysia",
-      "headline": "Mastermind known, not nabbed: Home minister says Air Force drug ring boss gave cops the slip",
-      "summary": "Key points: Police have identified the mastermind of a drug syndicate involving Royal Malaysian Air Force (RMAF) pe...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-11-28T15:36:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/11/28/mastermind-known-not-nabbed-home-minister-says-air-force-drug-ring-boss-gave-cops-the-slip/245120",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-11-28-use-ai-to-fight-ai-fahmi-urges-public-to-verify-deepfakes-and-false-info-with-chat",
-      "category": "malaysia",
-      "headline": "‘Use AI to fight AI’: Fahmi urges public to verify deepfakes and false info with chatbots",
-      "summary": "Key points: KUALA LUMPUR, Nov 28 — The public is encouraged to harness artificial intelligence (AI) technology to verify the authent...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-11-28T15:18:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/11/28/use-ai-to-fight-ai-fahmi-urges-public-to-verify-deepfakes-and-false-info-with-chatbots/245118",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-11-28-kota-sentosa-d-j-vu-two-lawyers-one-seat-dap-s-chong-chieng-jen-faces-gps-wilfred-",
-      "category": "malaysia",
-      "headline": "Kota Sentosa déjà vu: Two lawyers, one seat — DAP’s Chong Chieng Jen faces GPS’ Wilfred Yap 10 years later",
-      "summary": "Key points: After a decade, Sarawak political figures Chong Chieng Jen and Wilfred Yap Yau Sin are set to face off...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-11-28T15:13:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/11/28/kota-sentosa-deja-vu-two-lawyers-one-seat-daps-chong-chieng-jen-faces-gps-wilfred-yap-10-years-later/245116",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-11-28-loke-declines-comment-on-anwar-s-call-to-return-as-transport-minister",
-      "category": "malaysia",
-      "headline": "Loke declines comment on Anwar’s call to return as transport minister",
-      "summary": "Key points: Seremban Member of Parliament Anthony Loke today declined to comment on Prime Minister Datuk Seri Anw...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-11-28T15:10:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/11/28/loke-declines-comment-on-anwars-call-to-return-as-transport-minister/245115",
-          "publisher_type": "news"
         }
       ],
       "topics": [
