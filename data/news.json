@@ -1,8 +1,58 @@
 {
-  "generated_at": "2026-12-09T14:25:20+08:00",
+  "generated_at": "2026-12-10T06:02:15+08:00",
   "timezone": "Asia/Kuala_Lumpur",
   "refresh_interval_hours": 4,
   "stories": [
+    {
+      "id": "2026-12-10-s-p-500-finishes-about-flat-after-fed-raises-rates-flags-more-hikes",
+      "category": "markets_investment",
+      "headline": "S&P 500 finishes about flat after Fed raises rates, flags more hikes",
+      "summary": "Key points: Federal Reserve Chair Kevin Warsh said \"inflation is too high\" but added that he does not believe the situation is getting worse.",
+      "why_it_matters": "This can influence markets, currency, rates, corporate earnings or investor positioning.",
+      "published_at": "2026-12-10T05:49:28+08:00",
+      "source_links": [
+        {
+          "name": "CNA Latest",
+          "url": "https://www.channelnewsasia.com/world/fed-raises-interest-rates-us-stocks-wall-street-warsh-6660121",
+          "publisher_type": "news"
+        },
+        {
+          "name": "X Channel NewsAsia",
+          "url": "https://x.com/ChannelNewsAsia",
+          "publisher_type": "social"
+        },
+        {
+          "name": "Facebook Channel NewsAsia",
+          "url": "https://www.facebook.com/ChannelNewsAsia",
+          "publisher_type": "social"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 4,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-12-09-kl-foodies-can-soon-hop-on-ecrl-for-nasi-kerabu-and-akok-in-kelantan",
+      "category": "malaysia",
+      "headline": "KL foodies can soon hop on ECRL for ‘nasi kerabu’ and ‘akok’ in Kelantan",
+      "summary": "Key points: KOTA BHARU, Dec 9 — Kelantan’s rich variety of traditional food, passed down through generations, could become a major t...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-12-09T21:00:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/09/kl-foodies-can-soon-hop-on-ecrl-for-nasi-kerabu-and-akok-in-kelantan/246535",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
     {
       "id": "2026-12-09-how-a-century-old-bidayuh-longhouse-is-keeping-heritage-alive-and-creating-jobs-in",
       "category": "malaysia",
@@ -24,33 +74,949 @@
       "confidence": "reported_unconfirmed"
     },
     {
-      "id": "2026-12-09-nurses-beyond-borders",
+      "id": "2026-12-09-working-in-hell-india-s-sewer-cleaners-risk-their-lives-in-banned-practice",
       "category": "world",
-      "headline": "Nurses beyond borders",
-      "summary": "Key points: CNA Latest reports that Nurses beyond borders.",
+      "headline": "‘Working in hell’: India’s sewer cleaners risk their lives in banned practice",
+      "summary": "Key points: NEW DELHI, Dec 9 — Deep inside a foul, blocked sewer in India’s capital, Rahul Pal was clearing human waste with his bar...",
       "why_it_matters": "This is a global or regional development that may affect risk appetite, trade, energy, technology or geopolitics.",
-      "published_at": "2026-12-09T14:15:29+08:00",
+      "published_at": "2026-12-09T21:00:00+08:00",
       "source_links": [
         {
-          "name": "CNA Latest",
-          "url": "https://www.channelnewsasia.com/interactive/nurses-beyond-borders/%2E",
+          "name": "Malay Mail World",
+          "url": "https://www.malaymail.com/news/world/2026/12/09/working-in-hell-indias-sewer-cleaners-risk-their-lives-in-banned-practice/246548",
           "publisher_type": "news"
-        },
-        {
-          "name": "X Channel NewsAsia",
-          "url": "https://x.com/ChannelNewsAsia",
-          "publisher_type": "social"
-        },
-        {
-          "name": "Facebook Channel NewsAsia",
-          "url": "https://www.facebook.com/ChannelNewsAsia",
-          "publisher_type": "social"
         }
       ],
       "topics": [
         "latest update"
       ],
       "importance": 4,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-12-09-the-spirit-of-my-ancestors-syria-s-entrepreneurs-return-home-to-rebuild-businesses",
+      "category": "world",
+      "headline": "‘The spirit of my ancestors’: Syria’s entrepreneurs return home to rebuild businesses two years after Assad’s fall",
+      "summary": "Key points: Zein Jbeily knew it wouldn’t be easy to revive her family’s traditional soap factory in Aleppo, but like...",
+      "why_it_matters": "This is a global or regional development that may affect risk appetite, trade, energy, technology or geopolitics.",
+      "published_at": "2026-12-09T21:00:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail World",
+          "url": "https://www.malaymail.com/news/world/2026/12/09/the-spirit-of-my-ancestors-syrias-entrepreneurs-return-home-to-rebuild-businesses-two-years-after-assads-fall/246545",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 4,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-12-09-seven-armed-filipinos-detained-in-lahad-datu-to-be-remanded-for-four-days-from-tom",
+      "category": "malaysia",
+      "headline": "Seven armed Filipinos detained in Lahad Datu to be remanded for four days from tomorrow, says Sabah police chief",
+      "summary": "Key points: LAHAD DATU, Dec 9 — Seven Philippine nationals, who were detained here yesterday while in possession of weapons, will be...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-12-09T20:00:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/09/seven-armed-filipinos-detained-in-lahad-datu-to-be-remanded-for-four-days-from-tomorrow-says-sabah-police-chief/246619",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-12-09-abang-johari-tells-sarawak-election-rivals-not-to-let-political-differences-become",
+      "category": "malaysia",
+      "headline": "Abang Johari tells Sarawak election rivals not to let political differences become personal",
+      "summary": "Key points: Political differences should not become a source of personal enmity, as all parties must prioritise uni...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-12-09T19:38:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/09/abang-johari-tells-sarawak-election-rivals-not-to-let-political-differences-become-personal/246618",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-12-09-indonesian-police-arrest-malaysian-among-five-in-malaysia-indonesia-drug-network-b",
+      "category": "malaysia",
+      "headline": "Indonesian police arrest Malaysian among five in Malaysia-Indonesia drug network bust across Batam, Jakarta and Lombok, seize 2.67",
+      "summary": "Key points: Indonesian police have busted a Malaysia-Indonesia drug trafficking network, arresting five suspects, i...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-12-09T19:26:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/09/indonesian-police-arrest-malaysian-among-five-in-malaysia-indonesia-drug-network-bust-across-batam-jakarta-and-lombok-seize-267kg-of-meth/246617",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-12-09-unsubsidised-diesel-down-5-sen-ron97-up-10-sen-ron95-unchanged-from-tomorrow",
+      "category": "malaysia",
+      "headline": "Unsubsidised diesel down 5 sen, RON97 up 10 sen, RON95 unchanged from tomorrow",
+      "summary": "Key points: KUALA LUMPUR, Dec 9 — The retail price of unsubsidised diesel will drop by five sen per litre to RM4.37, from RM4.42 pre...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-12-09T19:14:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/09/unsubsidised-diesel-down-5-sen-ron97-up-10-sen-ron95-unchanged-from-tomorrow/246616",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-12-09-ringgit-closes-higher-against-us-dollar-ahead-of-fed-decision",
+      "category": "markets_investment",
+      "headline": "Ringgit closes higher against US dollar ahead of Fed decision",
+      "summary": "Key points: KUALA LUMPUR, Dec 9 — The ringgit ended higher against the US dollar on Wednesday as market participants awaited the out...",
+      "why_it_matters": "This can influence markets, currency, rates, corporate earnings or investor positioning.",
+      "published_at": "2026-12-09T18:50:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Money",
+          "url": "https://www.malaymail.com/news/money/2026/12/09/ringgit-closes-higher-against-us-dollar-ahead-of-fed-decision/246614",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 4,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-12-09-ahmad-merican-leaves-enduring-legacy-in-malaysia-s-music-and-broadcasting-says-anw",
+      "category": "malaysia",
+      "headline": "Ahmad Merican leaves enduring legacy in Malaysia’s music and broadcasting, says Anwar",
+      "summary": "Key points: KUALA LUMPUR, Dec 9 — National music and broadcasting icon Tan Sri Ahmad Othman Merican, better known as Ahmad Merican,...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-12-09T18:49:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/09/ahmad-merican-leaves-enduring-legacy-in-malaysias-music-and-broadcasting-says-anwar/246613",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "malaysia",
+        "kuala lumpur",
+        "anwar",
+        "war"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-12-09-sweetheart-don-t-come-in-singapore-envoy-tells-court-how-he-confronted-armed-robbe",
+      "category": "malaysia",
+      "headline": "‘Sweetheart, don’t come in’: Singapore envoy tells court how he confronted armed robbers at Bangsar clinic, suffered eye injury",
+      "summary": "Key points: KUALA LUMPUR, Dec 9 — The Singapore High Commissioner to Malaysia told the Sessions Court here today how he came face to...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-12-09T18:39:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/09/sweetheart-dont-come-in-singapore-envoy-tells-court-how-he-confronted-armed-robbers-at-bangsar-clinic-suffered-eye-injury/246612",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-12-09-cabinet-receives-report-on-ministries-anti-corruption-measures-after-anwar-s-direc",
+      "category": "malaysia",
+      "headline": "Cabinet receives report on ministries’ anti-corruption measures after Anwar’s directive",
+      "summary": "Key points: Chief Secretary to the Government Tan Sri Shamsul Azri Abu Bakar today presented a report to the Cabi...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-12-09T18:33:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/09/cabinet-receives-report-on-ministries-anti-corruption-measures-after-anwars-directive/246611",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-12-09-north-korea-fires-short-range-ballistic-missiles-days-after-kim-s-china-visit-says",
+      "category": "world",
+      "headline": "North Korea fires short-range ballistic missiles days after Kim's China visit, says Seoul",
+      "summary": "Key points: North Korea fired multiple short-range ballistic missiles towards the sea today Seoul’s military said, da...",
+      "why_it_matters": "This is a global or regional development that may affect risk appetite, trade, energy, technology or geopolitics.",
+      "published_at": "2026-12-09T18:30:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail World",
+          "url": "https://www.malaymail.com/news/world/2026/12/09/north-korea-fires-short-range-ballistic-missiles-days-after-kims-china-visit-says-seoul/246610",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 4,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-12-09-selangor-bmw-malaysia-to-launch-automotive-training-centre-in-early-2027-says-mb",
+      "category": "malaysia",
+      "headline": "Selangor, BMW Malaysia to launch automotive training centre in early 2027, says MB",
+      "summary": "Key points: SHAH ALAM, Dec 9 — The Selangor state government is collaborating with BMW Group Malaysia to develop a BMW training cent...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-12-09T18:18:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/09/selangor-bmw-malaysia-to-launch-automotive-training-centre-in-early-2027-says-mb/246609",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-12-09-twenty-four-shah-alam-councillors-seek-review-of-mayor-s-leadership-over-flood-man",
+      "category": "malaysia",
+      "headline": "Twenty-four Shah Alam councillors seek review of mayor’s leadership over flood, management concerns",
+      "summary": "Key points: SHAH ALAM, Dec 9 — Twenty-four Shah Alam City Council (MBSA) councillors have asked Selangor Menteri Besar Datuk Seri Am...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-12-09T18:13:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/09/twenty-four-shah-alam-councillors-seek-review-of-mayors-leadership-over-flood-management-concerns/246608",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-12-09-azalina-ag-public-prosecutor-separation-bill-to-return-to-rulers-in-2027-after-rev",
+      "category": "malaysia",
+      "headline": "Azalina: AG-Public Prosecutor separation Bill to return to Rulers in 2027 after revisions",
+      "summary": "Key points: Improvements to the Bill on the separation of the roles of the Attorney General and Public Prosecutor...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-12-09T18:04:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/09/azalina-ag-public-prosecutor-separation-bill-to-return-to-rulers-in-2027-after-revisions/246607",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-12-09-national-broadcasting-pioneer-ahmad-merican-grand-old-man-of-television-dies-at-10",
+      "category": "malaysia",
+      "headline": "National broadcasting pioneer Ahmad Merican, ‘Grand Old Man of Television’, dies at 102",
+      "summary": "Key points: KUALA LUMPUR, Dec 9 — Veteran broadcaster Tan Sri Ahmad Othman Merican, better known as Ahmad Merican and widely regarde...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-12-09T17:53:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/09/national-broadcasting-pioneer-ahmad-merican-grand-old-man-of-television-dies-at-102/246605",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-12-09-fahmi-langkawi-to-get-new-ferry-service-by-mid-2027",
+      "category": "malaysia",
+      "headline": "Fahmi: Langkawi to get new ferry service by mid-2027",
+      "summary": "Key points: A new ferry service to Langkawi is expected to commence operations around mid-2027, as part of the go...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-12-09T17:48:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/09/fahmi-langkawi-to-get-new-ferry-service-by-mid-2027/246603",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-12-09-teacher-ordered-to-enter-defence-over-claim-zara-qairina-was-placed-in-washing-mac",
+      "category": "malaysia",
+      "headline": "Teacher ordered to enter defence over claim Zara Qairina was placed in washing machine",
+      "summary": "Key points: The Magistrate’s Court here today ordered an English language teacher to enter her defence against a cha...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-12-09T17:40:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/09/teacher-ordered-to-enter-defence-over-claim-zara-qairina-was-placed-in-washing-machine/246600",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-12-09-fahmi-govt-takes-lahad-datu-incident-seriously-as-seven-armed-filipinos-detained-p",
+      "category": "malaysia",
+      "headline": "Fahmi: Govt takes Lahad Datu incident seriously as seven armed Filipinos detained, probe underway",
+      "summary": "Key points: Communications Minister Datuk Seri Fahmi Fadzil said the government views seriously the incident in L...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-12-09T17:36:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/09/fahmi-govt-takes-lahad-datu-incident-seriously-as-seven-armed-filipinos-detained-probe-underway/246599",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-12-09-macc-calls-maritime-executive-over-rm220-million-petroleum-cargo-complaint",
+      "category": "malaysia",
+      "headline": "MACC calls maritime executive over RM220 million petroleum cargo complaint",
+      "summary": "Key points: KUALA LUMPUR, Dec 9 — The Malaysian Anti-Corruption Commission (MACC) has called maritime industry executive Datuk Seri...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-12-09T17:26:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/09/macc-calls-maritime-executive-over-rm220-million-petroleum-cargo-complaint/246598",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-12-09-sabah-cites-12-mount-kinabalu-deaths-in-defence-of-proposed-glamping-facility",
+      "category": "malaysia",
+      "headline": "Sabah cites 12 Mount Kinabalu deaths in defence of proposed glamping facility",
+      "summary": "Key points: KOTA KINABALU, Dec 9 — Twelve climbers have died on Mount Kinabalu since 2016, with eight of the deaths occurring at ele...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-12-09T17:24:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/09/sabah-cites-12-mount-kinabalu-deaths-in-defence-of-proposed-glamping-facility/246597",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-12-09-sarawak-polls-landslide-victory-for-gps-wouldn-t-mean-absence-of-checks-and-balanc",
+      "category": "malaysia",
+      "headline": "Sarawak polls: Landslide victory for GPS wouldn’t mean absence of checks and balances, says Abdul Karim",
+      "summary": "Key points: KOTA SAMARAHAN, Dec 9 — A strong electoral victory for Gabungan Parti Sarawak (GPS) would not mean the coalition could g...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-12-09T17:20:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/09/sarawak-polls-landslide-victory-for-gps-wouldnt-mean-absence-of-checks-and-balances-says-abdul-karim/246596",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-12-09-sarawak-polls-state-aid-continues-regardless-of-who-voters-pick-says-dap-s-dr-kelv",
+      "category": "malaysia",
+      "headline": "Sarawak polls: State aid continues regardless of who voters pick, says DAP’s Dr Kelvin Yii",
+      "summary": "Key points: Democratic Action Party (DAP) candidate for Batu Lintang Dr Kelvin Yii said voters should not fear losi...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-12-09T17:10:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/09/sarawak-polls-state-aid-continues-regardless-of-who-voters-pick-says-daps-dr-kelvin-yii/246595",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-12-09-court-of-appeal-upholds-34-year-jail-term-for-man-who-murdered-lecturer-wife",
+      "category": "malaysia",
+      "headline": "Court of Appeal upholds 34-year jail term for man who murdered lecturer wife",
+      "summary": "Key points: The Court of Appeal today upheld the 34-year jail term and 12 strokes of the cane imposed on a freela...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-12-09T17:09:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/09/court-of-appeal-upholds-34-year-jail-term-for-man-who-murdered-lecturer-wife/246594",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-12-09-no-more-indefinite-terms-as-new-law-caps-co-op-board-tenures-at-nine-years",
+      "category": "malaysia",
+      "headline": "No more indefinite terms as new law caps co-op board tenures at nine years",
+      "summary": "Key points: KUALA LUMPUR, Dec 9 — The tenure of cooperative board members nationwide will be limited to a maximum of nine years, or...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-12-09T17:07:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/09/no-more-indefinite-terms-as-new-law-caps-co-op-board-tenures-at-nine-years/246593",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-12-09-sarawak-polls-minority-communities-must-have-a-voice-in-state-legislative-assembly",
+      "category": "malaysia",
+      "headline": "Sarawak polls: Minority communities must have a voice in State Legislative Assembly, Parliament, says Awang Tengah",
+      "summary": "Key points: Sarawak must ensure minority ethnic communities are represented in Parliament and the State Legislative As...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-12-09T17:00:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/09/sarawak-polls-minority-communities-must-have-a-voice-in-state-legislative-assembly-parliament-says-awang-tengah/246591",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-12-09-johor-police-get-107-new-posts-to-secure-rts-link-ahead-of-2027-launch",
+      "category": "malaysia",
+      "headline": "Johor police get 107 new posts to secure RTS Link ahead of 2027 launch",
+      "summary": "Key points: JOHOR BAHRU, Dec 9 — Johor Police have received approval from the Public Service Department (JPA) for 107 new positions...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-12-09T16:58:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/09/johor-police-get-107-new-posts-to-secure-rts-link-ahead-of-2027-launch/246590",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-12-09-works-ministry-identifies-18-very-high-risk-slopes-in-penang-s-bukit-bendera",
+      "category": "malaysia",
+      "headline": "Works Ministry identifies 18 very high-risk slopes in Penang’s Bukit Bendera",
+      "summary": "Key points: KUALA LUMPUR, Dec 9 — A total of 18 slopes along two roads in the Bukit Bendera parliamentary constituency in Penang hav...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-12-09T16:51:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/09/works-ministry-identifies-18-very-high-risk-slopes-in-penangs-bukit-bendera/246589",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-12-09-mother-boyfriend-charged-with-attempting-to-sell-five-year-old-daughter-in-melaka",
+      "category": "malaysia",
+      "headline": "Mother, boyfriend charged with attempting to sell five-year-old daughter in Melaka",
+      "summary": "Key points: A couple pleaded not guilty today in two separate proceedings at the Ayer Keroh Sessions Court and Melak...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-12-09T16:50:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/09/mother-boyfriend-charged-with-attempting-to-sell-five-year-old-daughter-in-melaka/246585",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-12-09-court-orders-psychiatric-evaluation-for-man-accused-of-kicking-kelantan-mb",
+      "category": "malaysia",
+      "headline": "Court orders psychiatric evaluation for man accused of kicking Kelantan MB",
+      "summary": "Key points: PASIR MAS, Dec 9 — A business analyst at a broadcasting company pleaded not guilty at the Magistrates’ Court today to vo...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-12-09T16:40:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/09/court-orders-psychiatric-evaluation-for-man-accused-of-kicking-kelantan-mb/246588",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-12-09-sarawak-to-press-ahead-with-hydrogen-plans-despite-cancellation-of-rm8-5b-h2ornbil",
+      "category": "malaysia",
+      "headline": "Sarawak to press ahead with hydrogen plans despite cancellation of RM8.5b H2ornbill project, says Abang Johari",
+      "summary": "Key points: Sarawak will press ahead with its hydrogen development plans despite the cancellation of the RM8.5 bill...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-12-09T16:37:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/09/sarawak-to-press-ahead-with-hydrogen-plans-despite-cancellation-of-rm85b-h2ornbill-project-says-abang-johari/246586",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-12-09-global-markets-slip-as-fed-rate-decision-looms-and-tech-jitters-mount",
+      "category": "markets_investment",
+      "headline": "Global markets slip as Fed rate decision looms and tech jitters mount",
+      "summary": "Key points: HONG KONG, Dec 9 — Stocks fell Wednesday as investors jockeyed for position ahead of the Federal Reserve’s policy meetin...",
+      "why_it_matters": "This can influence markets, currency, rates, corporate earnings or investor positioning.",
+      "published_at": "2026-12-09T16:34:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Money",
+          "url": "https://www.malaymail.com/news/money/2026/12/09/global-markets-slip-as-fed-rate-decision-looms-and-tech-jitters-mount/246584",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "market",
+        "markets",
+        "stock",
+        "rate"
+      ],
+      "importance": 4,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-12-09-fire-in-johor-bahru-apartment-kills-37-year-old-man-injures-woman",
+      "category": "malaysia",
+      "headline": "Fire in Johor Bahru apartment kills 37-year-old man, injures woman",
+      "summary": "Key points: JOHOR BAHRU, Dec 9 — A 37-year-old man died following a fire in a sixth-floor unit of The Raffles Suite apartment comple...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-12-09T16:29:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/09/fire-in-johor-bahru-apartment-kills-37-year-old-man-injures-woman/246582",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-12-09-vietnamese-woman-jailed-12-years-for-drink-driving-crash-that-killed-penang-teen",
+      "category": "malaysia",
+      "headline": "Vietnamese woman jailed 12 years for drink-driving crash that killed Penang teen",
+      "summary": "Key points: GEORGE TOWN, Dec 9 — A Vietnamese woman was sentenced to 12 years’ jail and fined RM50,000 or 10 months’ jail in default...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-12-09T16:21:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/09/vietnamese-woman-jailed-12-years-for-drink-driving-crash-that-killed-penang-teen/246581",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-12-09-not-the-kind-of-wrapped-employees-wanted-spotify-slashes-5pc-of-global-staff",
+      "category": "markets_investment",
+      "headline": "Not the kind of ‘Wrapped’ employees wanted: Spotify slashes 5pc of global staff",
+      "summary": "Key points: Music streaming giant Spotify said Wednesday that it would reduce its number of employees by five per...",
+      "why_it_matters": "This can influence markets, currency, rates, corporate earnings or investor positioning.",
+      "published_at": "2026-12-09T16:06:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Money",
+          "url": "https://www.malaymail.com/news/money/2026/12/09/not-the-kind-of-wrapped-employees-wanted-spotify-slashes-5pc-of-global-staff/246578",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 4,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-12-09-police-believe-three-wanted-suspects-in-rmaf-linked-drug-case-have-fled-to-indones",
+      "category": "malaysia",
+      "headline": "Police believe three wanted suspects in RMAF-linked drug case have fled to Indonesia",
+      "summary": "Key points: SHAH ALAM, Dec 9 — Three individuals wanted by police in connection with investigations into a drug smuggling syndicate...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-12-09T16:05:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/09/police-believe-three-wanted-suspects-in-rmaf-linked-drug-case-have-fled-to-indonesia/246577",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-12-09-esscom-on-guard-amid-probe-into-alleged-philippine-police-links-after-lahad-datu-a",
+      "category": "malaysia",
+      "headline": "Esscom on guard amid probe into alleged Philippine police links after Lahad Datu arrests",
+      "summary": "Key points: LAHAD DATU, Dec 9 —The Eastern Sabah Security Command (Esscom) is on high alert following the arrest of seven individual...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-12-09T16:00:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/09/esscom-on-guard-amid-probe-into-alleged-philippine-police-links-after-lahad-datu-arrests/246575",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-12-09-back-in-office-anthony-loke-vows-focus-on-ecrl-debut-rts-completion",
+      "category": "malaysia",
+      "headline": "Back in office, Anthony Loke vows focus on ECRL debut, RTS completion",
+      "summary": "Key points: Seremban MP Anthony Loke today resumed his duties as Transport Minister, with his main focus on advan...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-12-09T15:49:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/09/back-in-office-anthony-loke-vows-focus-on-ecrl-debut-rts-completion/246573",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-12-09-mukhriz-secures-stay-on-rm5m-tax-assessment-pending-court-of-appeal-bid",
+      "category": "malaysia",
+      "headline": "Mukhriz secures stay on RM5m tax assessment pending Court of Appeal bid",
+      "summary": "Key points: KUALA LUMPUR, Dec 9 — The High Court today granted Datuk Seri Mukhriz Mahathir’s ad interim stay application against an...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-12-09T15:40:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/09/mukhriz-secures-stay-on-rm5m-tax-assessment-pending-court-of-appeal-bid/246570",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-12-09-technical-issues-at-grab-s-banking-partner-disrupt-driver-cash-outs-for-second-tim",
+      "category": "malaysia",
+      "headline": "Technical issues at Grab’s banking partner disrupt driver cash-outs for second time this week",
+      "summary": "Key points: KUALA LUMPUR, Dec 9 — Grab has suspended its cash-out facility for drivers and delivery riders for a second time this we...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-12-09T15:38:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/09/technical-issues-at-grabs-banking-partner-disrupt-driver-cash-outs-for-second-time-this-week/246572",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-12-09-sabah-collected-rm24-5b-in-palm-oil-sales-tax-since-1999-says-assistant-finance-mi",
+      "category": "markets_investment",
+      "headline": "Sabah collected RM24.5b in palm oil sales tax since 1999, says assistant finance minister",
+      "summary": "Key points: KOTA KINABALU, Dec 9 — Sabah has collected RM24.53 billion in state sales tax on crude palm oil (CPO) since 1999, with a...",
+      "why_it_matters": "This can influence markets, currency, rates, corporate earnings or investor positioning.",
+      "published_at": "2026-12-09T15:15:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/09/sabah-collected-rm245b-in-palm-oil-sales-tax-since-1999-says-assistant-finance-minister/246569",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 4,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-12-09-malaysia-indonesia-strengthen-cooperation-in-population-family-development-bernama",
+      "category": "malaysia",
+      "headline": "Malaysia, Indonesia Strengthen Cooperation In Population, Family Development - bernama",
+      "summary": "Key points: Malaysia, Indonesia Strengthen Cooperation In Population, Family Development bernama",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-12-09T15:08:48+08:00",
+      "source_links": [
+        {
+          "name": "BERNAMA via Google News",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9PX0dVUjNHaWtDTTNmZkNOZ0p5RWVoU3Z2aFFUZlE2NHZFOS1NVjU4MzQtVjlGZ2JRLTJTVjRITEJyRUVLak5GSHBjSUh4bXlJUkgyY2RNRXRJNTVhUkJlOFQ5bmY?oc=5",
+          "publisher_type": "news"
+        },
+        {
+          "name": "X BERNAMA",
+          "url": "https://x.com/bernamadotcom",
+          "publisher_type": "social"
+        },
+        {
+          "name": "Facebook BERNAMA",
+          "url": "https://www.facebook.com/BernamaTV",
+          "publisher_type": "social"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-12-09-palm-oil-shipment-papers-at-odds-certificates-of-origin-say-refined-bill-of-lading",
+      "category": "markets_investment",
+      "headline": "Palm oil shipment papers at odds: Certificates of Origin say refined, bill of lading says crude",
+      "summary": "Key points: KUALA LUMPUR, Dec 9 — Four Certificates of Origin (COOs) for a palm oil shipment describe the cargo as refined palm olei...",
+      "why_it_matters": "This can influence markets, currency, rates, corporate earnings or investor positioning.",
+      "published_at": "2026-12-09T15:06:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Money",
+          "url": "https://www.malaymail.com/news/money/2026/12/09/palm-oil-shipment-papers-at-odds-certificates-of-origin-say-refined-bill-of-lading-says-crude/246566",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 4,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-12-09-extra-hands-for-primary-schools-as-moe-to-hire-400-teaching-assistants",
+      "category": "malaysia",
+      "headline": "Extra hands for primary schools as MoE to hire 400 teaching assistants",
+      "summary": "Key points: KUALA LUMPUR, Dec 9 — The Ministry of Education (MoE) will hire 400 teaching assistants (MyPG) for placement in primary...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-12-09T15:02:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/09/extra-hands-for-primary-schools-as-moe-to-hire-400-teaching-assistants/246565",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-12-09-sarawak-polls-gps-kevin-lau-gets-wong-soon-koh-s-backing-in-bawang-assan-bid",
+      "category": "malaysia",
+      "headline": "Sarawak polls: GPS’ Kevin Lau gets Wong Soon Koh’s backing in Bawang Assan bid",
+      "summary": "Key points: Retiring from politics after 35 years in the ring is far from the end of the road for Datuk Seri Wong Soon...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-12-09T14:50:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/09/sarawak-polls-gps-kevin-lau-gets-wong-soon-kohs-backing-in-bawang-assan-bid/246563",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-12-09-malaysia-said-to-grant-us-request-on-ai-project-to-counter-china-bloomberg-the-edg",
+      "category": "malaysia",
+      "headline": "Malaysia said to grant US request on AI project to counter China — Bloomberg - The Edge Malaysia",
+      "summary": "Key points: Malaysia said to grant US request on AI project to counter China — Bloomberg The Edge Malaysia",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-12-09T14:42:31+08:00",
+      "source_links": [
+        {
+          "name": "The Edge Malaysia via Google News",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9qX1BUQWdNWlRTcUtSeHZVb3FQZmFWaWl2c191Q0VJcW12eVc5V2phdHVpVG9FZ0F4V0VQNmVYVl9La3BCTUxOdzFMaGhESVlC?oc=5",
+          "publisher_type": "news"
+        },
+        {
+          "name": "X The Edge Malaysia",
+          "url": "https://x.com/theedgemalaysia",
+          "publisher_type": "social"
+        },
+        {
+          "name": "Facebook The Edge Malaysia",
+          "url": "https://www.facebook.com/theedgemalaysia",
+          "publisher_type": "social"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-12-09-fugitive-in-rmaf-drug-smuggling-case-applied-to-join-phrs-but-was-never-accepted-s",
+      "category": "malaysia",
+      "headline": "Fugitive in RMAF drug smuggling case applied to join PHRS but was never accepted, says party president",
+      "summary": "Key points: KOTA KINABALU, Dec 9 — Parti Harapan Rakyat Sabah (PHRS) has denied allegations that fugitive businessman Devid Udin is...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-12-09T14:30:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/09/fugitive-in-rmaf-drug-smuggling-case-applied-to-join-phrs-but-was-never-accepted-says-party-president/246564",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
       "confidence": "reported_unconfirmed"
     },
     {
@@ -134,26 +1100,6 @@
       "confidence": "reported_unconfirmed"
     },
     {
-      "id": "2026-12-09-historic-first-or-political-revenge-south-korea-ruling-party-moves-to-oust-country",
-      "category": "world",
-      "headline": "Historic first or political revenge? South Korea ruling party moves to oust country’s chief justice",
-      "summary": "Key points: South Korea’s ruling party filed a motion Wednesday to impeach the country’s chief justice, a move a UN e...",
-      "why_it_matters": "This is a global or regional development that may affect risk appetite, trade, energy, technology or geopolitics.",
-      "published_at": "2026-12-09T13:37:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail World",
-          "url": "https://www.malaymail.com/news/world/2026/12/09/historic-first-or-political-revenge-south-korea-ruling-party-moves-to-oust-countrys-chief-justice/246553",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 4,
-      "confidence": "reported_unconfirmed"
-    },
-    {
       "id": "2026-12-09-maid-interrupts-robbery-in-progress-in-pagoh-couple-found-tied-up-with-woman-dead-",
       "category": "malaysia",
       "headline": "Maid interrupts robbery in progress in Pagoh; couple found tied up with woman dead, husband injured",
@@ -171,6 +1117,26 @@
         "latest update"
       ],
       "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-12-09-historic-first-or-political-revenge-south-korea-ruling-party-moves-to-oust-country",
+      "category": "world",
+      "headline": "Historic first or political revenge? South Korea ruling party moves to oust country’s chief justice",
+      "summary": "Key points: South Korea’s ruling party filed a motion Wednesday to impeach the country’s chief justice, a move a UN e...",
+      "why_it_matters": "This is a global or regional development that may affect risk appetite, trade, energy, technology or geopolitics.",
+      "published_at": "2026-12-09T13:37:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail World",
+          "url": "https://www.malaymail.com/news/world/2026/12/09/historic-first-or-political-revenge-south-korea-ruling-party-moves-to-oust-countrys-chief-justice/246553",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 4,
       "confidence": "reported_unconfirmed"
     },
     {
@@ -264,972 +1230,6 @@
         {
           "name": "Malay Mail Malaysia",
           "url": "https://www.malaymail.com/news/malaysia/2026/12/09/high-court-rules-45-minute-meal-break-counts-towards-paper-manufacturers-eight-hour-work-shifts/246541",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-12-09-teen-dies-after-losing-control-crashing-myvi-into-kota-kemuning-toll-plaza-divider",
-      "category": "malaysia",
-      "headline": "Teen dies after losing control, crashing Myvi into Kota Kemuning toll plaza divider",
-      "summary": "Key points: KUALA LUMPUR, Dec 9 — A 19-year-old man died early this morning after the Perodua Myvi he was driving lost control and c...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-12-09T12:48:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/09/teen-dies-after-losing-control-crashing-myvi-into-kota-kemuning-toll-plaza-divider/246542",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-12-09-schools-reopen-from-jan-4-2027-as-moe-works-to-limit-impact-of-spm-delays",
-      "category": "malaysia",
-      "headline": "Schools reopen from Jan 4, 2027 as MoE works to limit impact of SPM delays",
-      "summary": "Key points: KUALA LUMPUR, Dec 9 — The Education Ministry (MoE) has set the 2027 school session dates to ensure that students’ learni...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-12-09T12:40:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/09/schools-reopen-from-jan-4-2027-as-moe-works-to-limit-impact-of-spm-delays/246540",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-12-09-malaysia-shouldn-t-stop-at-assembling-chips-if-it-wants-bigger-ai-rewards-says-ten",
-      "category": "malaysia",
-      "headline": "Malaysia shouldn’t stop at assembling chips if it wants bigger AI rewards, says Tengku Zafrul",
-      "summary": "Key points: KUALA LUMPUR, Dec 9 — Malaysia can capture greater value from the global digital and artificial intelligence (AI) boom a...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-12-09T12:28:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/09/malaysia-shouldnt-stop-at-assembling-chips-if-it-wants-bigger-ai-rewards-says-tengku-zafrul/246539",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-12-09-two-dead-at-hiroshima-dental-clinic-in-rare-outbreak-of-gun-violence-in-japan",
-      "category": "world",
-      "headline": "Two dead at Hiroshima dental clinic in rare outbreak of gun violence in Japan",
-      "summary": "Key points: Two people were dead after a suspected shooting Wednesday at a dental clinic in the western Japanese city...",
-      "why_it_matters": "This is a global or regional development that may affect risk appetite, trade, energy, technology or geopolitics.",
-      "published_at": "2026-12-09T12:27:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail World",
-          "url": "https://www.malaymail.com/news/world/2026/12/09/two-dead-at-hiroshima-dental-clinic-in-rare-outbreak-of-gun-violence-in-japan/246538",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 4,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-12-09-dpm-fadillah-urges-sarawakians-to-back-gps-for-stability-and-development-continuit",
-      "category": "malaysia",
-      "headline": "DPM Fadillah urges Sarawakians to back GPS for stability and development continuity",
-      "summary": "Key points: Deputy Prime Minister Datuk Seri Fadillah Yusof has urged Sarawak voters to give Gabungan Parti Sarawak...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-12-09T12:20:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/09/dpm-fadillah-urges-sarawakians-to-back-gps-for-stability-and-development-continuity/246536",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-12-09-cm-sabah-records-highest-ever-rm161m-scholarship-payout-for-16-207-students",
-      "category": "malaysia",
-      "headline": "CM: Sabah records highest-ever RM161m scholarship payout for 16,207 students",
-      "summary": "Key points: KUALA LUMPUR, Dec 9 — The Sabah government has disbursed a record RM161 million in scholarships to 16,207 students under...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-12-09T11:31:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/09/cm-sabah-records-highest-ever-rm161m-scholarship-payout-for-16207-students/246533",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-12-09-new-york-subway-killing-outrage-grows-as-13-year-old-faces-just-18-months-jail-for",
-      "category": "world",
-      "headline": "New York subway killing: Outrage grows as 13-year-old faces just 18 months’ jail for fatal attack on Chinese chef",
-      "summary": "Key points: NEW YORK, Dec 9 — A New York councilwoman on Tuesday vowed Asians living in the city would refuse to be “an easy target”...",
-      "why_it_matters": "This is a global or regional development that may affect risk appetite, trade, energy, technology or geopolitics.",
-      "published_at": "2026-12-09T11:29:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail World",
-          "url": "https://www.malaymail.com/news/world/2026/12/09/new-york-subway-killing-outrage-grows-as-13-year-old-faces-just-18-months-jail-for-fatal-attack-on-chinese-chef/246531",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 4,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-12-09-khazanah-still-holds-16-3pc-stake-in-tnb-after-share-sale-says-finance-ministry",
-      "category": "malaysia",
-      "headline": "Khazanah still holds 16.3pc stake in TNB after share sale, says Finance Ministry",
-      "summary": "Key points: KUALA LUMPUR, Dec 9 — Khazanah Nasional Bhd (Khazanah) still holds a 16.3 per cent stake in Tenaga Nasional Bhd (TNB) af...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-12-09T11:20:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/09/khazanah-still-holds-163pc-stake-in-tnb-after-share-sale-says-finance-ministry/246530",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-12-09-atome-secures-rm695-mil-loan-to-support-growth-in-malaysia-the-edge-malaysia",
-      "category": "malaysia",
-      "headline": "Atome secures RM695 mil loan to support growth in Malaysia - The Edge Malaysia",
-      "summary": "Key points: Atome secures RM695 mil loan to support growth in Malaysia The Edge Malaysia",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-12-09T11:02:53+08:00",
-      "source_links": [
-        {
-          "name": "The Edge Malaysia via Google News",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ISlZVbFhjaU9aQk51aldCLXhaalNfZ3l0YTBPOXVYN1J0R195NTZxTVV1bVRZOWJhRE1WSG0zWGV1Vkp1YTMxZUtvTGJLVHFR?oc=5",
-          "publisher_type": "news"
-        },
-        {
-          "name": "X The Edge Malaysia",
-          "url": "https://x.com/theedgemalaysia",
-          "publisher_type": "social"
-        },
-        {
-          "name": "Facebook The Edge Malaysia",
-          "url": "https://www.facebook.com/theedgemalaysia",
-          "publisher_type": "social"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-12-09-melaka-firefighters-rescue-german-tourist-after-30-metre-cliff-fall-on-pulau-besar",
-      "category": "malaysia",
-      "headline": "Melaka firefighters rescue German tourist after 30-metre cliff fall on Pulau Besar",
-      "summary": "Key points: A 59-year-old German man broke his ankle after falling from a cliff about 30 metres high on Pulau Besar...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-12-09T11:00:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/09/melaka-firefighters-rescue-german-tourist-after-30-metre-cliff-fall-on-pulau-besar/246524",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-12-09-lawyer-files-police-report-after-police-witness-allegedly-tries-to-punch-another-l",
-      "category": "malaysia",
-      "headline": "Lawyer files police report after police witness allegedly tries to punch another lawyer over RM190m suit in Tawau court",
-      "summary": "Key points: KUALA LUMPUR, Dec 9 — A lawyer has lodged a police report following a disturbance in the Tawau High Court chambers, alle...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-12-09T10:55:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/09/lawyer-files-police-report-after-police-witness-allegedly-tries-to-punch-another-lawyer-over-rm190m-suit-in-tawau-court/246527",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-12-09-remote-control-horror-eight-men-charged-in-france-over-child-rape-and-abuse-livest",
-      "category": "world",
-      "headline": "Remote-control horror: Eight men charged in France over child rape and abuse livestreams in Philippines",
-      "summary": "Key points: Eight men have been charged in France on suspicion of involvement in rapes, assaults and acts of torture...",
-      "why_it_matters": "This is a global or regional development that may affect risk appetite, trade, energy, technology or geopolitics.",
-      "published_at": "2026-12-09T10:43:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail World",
-          "url": "https://www.malaymail.com/news/world/2026/12/09/remote-control-horror-eight-men-charged-in-france-over-child-rape-and-abuse-livestreams-in-philippines/246525",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 4,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-12-09-man-rescued-after-car-trapped-in-rembau-floodwaters-65-evacuated-in-jelebu",
-      "category": "malaysia",
-      "headline": "Man rescued after car trapped in Rembau floodwaters; 65 evacuated in Jelebu",
-      "summary": "Key points: KUALA LUMPUR, Dec 9 — A 41-year-old man was rescued early today after the car he was driving became trapped in rising fl...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-12-09T10:26:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/09/man-rescued-after-car-trapped-in-rembau-floodwaters-65-evacuated-in-jelebu/246522",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-12-09-azalina-says-cabinet-reviewing-remit-of-attorney-general-led-corporate-mafia-panel",
-      "category": "malaysia",
-      "headline": "Azalina says Cabinet reviewing remit of Attorney General-led corporate mafia panel",
-      "summary": "Key points: KUALA LUMPUR, Dec 9 — The Attorney General’s Chambers (AGC) presented the terms of reference (TOR) of the Special Invest...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-12-09T10:09:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/09/azalina-says-cabinet-reviewing-remit-of-attorney-general-led-corporate-mafia-panel/246521",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-12-09-megaspeed-spy-scandal-us-charges-cfo-over-illegal-nvidia-shipments-to-chinese-mili",
-      "category": "markets_investment",
-      "headline": "Megaspeed spy scandal: US charges ‘CFO’ over illegal Nvidia shipments to Chinese military",
-      "summary": "Key points: NEW YORK, Dec 9 — The US Justice Department on Tuesday announced charges against a Chinese national who allegedly coordi...",
-      "why_it_matters": "This can influence markets, currency, rates, corporate earnings or investor positioning.",
-      "published_at": "2026-12-09T10:07:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Money",
-          "url": "https://www.malaymail.com/news/money/2026/12/09/megaspeed-spy-scandal-us-charges-cfo-over-illegal-nvidia-shipments-to-chinese-military/246520",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 4,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-12-09-metmalaysia-issues-thunderstorm-warnings-for-sarawak-and-sabah-until-this-afternoo",
-      "category": "malaysia",
-      "headline": "MetMalaysia issues thunderstorm warnings for Sarawak and Sabah until this afternoon",
-      "summary": "Key points: KUALA LUMPUR, Dec 9 — The Malaysian Meteorological Department has issued thunderstorm warnings with heavy rain and stron...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-12-09T10:01:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/09/metmalaysia-issues-thunderstorm-warnings-for-sarawak-and-sabah-until-this-afternoon/246519",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-12-09-hajiji-puts-unity-centre-stage-as-sabah-launches-four-day-christmas-celebration",
-      "category": "malaysia",
-      "headline": "Hajiji puts unity centre stage as Sabah launches four-day Christmas celebration",
-      "summary": "Key points: KOTA KINABALU, Dec 9 — Sabah Chief Minister Datuk Seri Hajiji Noor said unity was not merely a slogan but a legacy of st...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-12-09T10:00:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/09/hajiji-puts-unity-centre-stage-as-sabah-launches-four-day-christmas-celebration/246518",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-12-09-ringgit-ticks-up-to-4-1385-versus-us-dollar-as-markets-price-in-expected-fed-rate-",
-      "category": "markets_investment",
-      "headline": "Ringgit ticks up to 4.1385 versus US dollar as markets price in expected Fed rate cut",
-      "summary": "Key points: KUALA LUMPUR, Dec 9 — The ringgit opened slightly higher against the US dollar on Wednesday, as sentiment remained cauti...",
-      "why_it_matters": "This can influence markets, currency, rates, corporate earnings or investor positioning.",
-      "published_at": "2026-12-09T09:36:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Money",
-          "url": "https://www.malaymail.com/news/money/2026/12/09/ringgit-ticks-up-to-41385-versus-us-dollar-as-markets-price-in-expected-fed-rate-cut/246514",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "kuala lumpur",
-        "ringgit",
-        "market",
-        "markets"
-      ],
-      "importance": 4,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-12-09-army-intercepts-speedboat-off-lahad-datu-arrests-seven-filipinos-with-firearms",
-      "category": "malaysia",
-      "headline": "Army intercepts speedboat off Lahad Datu, arrests seven Filipinos with firearms",
-      "summary": "Key points: KUALA LUMPUR, Dec 9 — Seven Filipino nationals were arrested by Malaysian Army personnel after a speedboat they were tra...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-12-09T09:36:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/09/army-intercepts-speedboat-off-lahad-datu-arrests-seven-filipinos-with-firearms/246513",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-12-09-malaysia-moves-to-lock-down-official-secrets-with-mandatory-encryption-policy",
-      "category": "malaysia",
-      "headline": "Malaysia moves to lock down official secrets with mandatory encryption policy",
-      "summary": "Key points: KUALA LUMPUR, Dec 9 — Encryption of sensitive public sector data and official government secrets during storage and tran...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-12-09T09:28:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/09/malaysia-moves-to-lock-down-official-secrets-with-mandatory-encryption-policy/246512",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "verified"
-    },
-    {
-      "id": "2026-12-09-tax-the-rich-ny-mayor-mamdani-aims-to-fund-childcare-and-free-buses-with-us-8b-hik",
-      "category": "world",
-      "headline": "‘Tax the rich’: NY Mayor Mamdani aims to fund childcare and free buses with US$8b hike",
-      "summary": "Key points: NEW YORK, Dec 9 — New York’s leftist Mayor Zohran Mamdani called Tuesday for US$8 billion (RM33 billion) of tax hikes on...",
-      "why_it_matters": "This is a global or regional development that may affect risk appetite, trade, energy, technology or geopolitics.",
-      "published_at": "2026-12-09T09:19:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail World",
-          "url": "https://www.malaymail.com/news/world/2026/12/09/tax-the-rich-ny-mayor-mamdani-aims-to-fund-childcare-and-free-buses-with-us8b-hike/246510",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 4,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-12-09-shattered-arm-collapsed-lung-survivor-mourns-friend-killed-in-suspected-cable-thef",
-      "category": "malaysia",
-      "headline": "Shattered arm, collapsed lung: Survivor mourns friend killed in suspected cable theft hit-and-run in Iskandar Puteri",
-      "summary": "Key points: KUALA LUMPUR, Dec 9 — R. Vinod Kumar says the physical pain of a shattered arm and a collapsed lung is nothing compared...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-12-09T09:18:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/09/shattered-arm-collapsed-lung-survivor-mourns-friend-killed-in-suspected-cable-theft-hit-and-run-in-iskandar-puteri/246509",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-12-09-police-record-five-statements-in-marudi-teacher-death-probe-find-no-criminal-eleme",
-      "category": "malaysia",
-      "headline": "Police record five statements in Marudi teacher death probe, find no criminal elements yet",
-      "summary": "Key points: Police have recorded statements from five people, including family members and school staff, to assist...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-12-09T09:16:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/09/police-record-five-statements-in-marudi-teacher-death-probe-find-no-criminal-elements-yet/246508",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-12-09-dewan-rakyat-wraps-up-37-day-sitting-after-passing-budget-2027-and-11-bills",
-      "category": "malaysia",
-      "headline": "Dewan Rakyat wraps up 37-day sitting after passing Budget 2027 and 11 Bills",
-      "summary": "Key points: KUALA LUMPUR, Dec 9 — The Third Meeting of the Fifth Session of the 15th Parliament adjourned yesterday after sitting fo...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-12-09T09:12:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/09/dewan-rakyat-wraps-up-37-day-sitting-after-passing-budget-2027-and-11-bills/246507",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-12-09-claude-ai-code-breaking-anthropic-prohibits-cryptographic-attacks-amid-nsa-warning",
-      "category": "markets_investment",
-      "headline": "Claude AI code breaking: Anthropic prohibits cryptographic attacks amid NSA warnings",
-      "summary": "Key points: SAN FRANCISCO, Dec 9 — Leading artificial intelligence (AI) lab Anthropic on Tuesday updated its policies to prohibit th...",
-      "why_it_matters": "This can influence markets, currency, rates, corporate earnings or investor positioning.",
-      "published_at": "2026-12-09T09:07:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Money",
-          "url": "https://www.malaymail.com/news/money/2026/12/09/claude-ai-code-breaking-anthropic-prohibits-cryptographic-attacks-amid-nsa-warnings/246506",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 4,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-12-09-two-year-old-dies-after-dashing-onto-banting-road-police-hunt-hit-and-run-driver",
-      "category": "malaysia",
-      "headline": "Two-year-old dies after dashing onto Banting road, police hunt hit-and-run driver",
-      "summary": "Key points: SHAH ALAM, Dec 9 — A two-year-old boy was killed after he was believed to have been struck by a vehicle in a hit-and-run...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-12-09T09:05:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/09/two-year-old-dies-after-dashing-onto-banting-road-police-hunt-hit-and-run-driver/246505",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-12-09-afghanistan-launches-retaliatory-strikes-on-pakistan-s-balochistan-claims-24-kille",
-      "category": "world",
-      "headline": "Afghanistan launches retaliatory strikes on Pakistan’s Balochistan, claims 24 killed or wounded",
-      "summary": "Key points: Afghanistan’s defence ministry said on Wednesday its forces had carried out strikes overnight in southwes...",
-      "why_it_matters": "This is a global or regional development that may affect risk appetite, trade, energy, technology or geopolitics.",
-      "published_at": "2026-12-09T08:41:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail World",
-          "url": "https://www.malaymail.com/news/world/2026/12/09/afghanistan-launches-retaliatory-strikes-on-pakistans-balochistan-claims-24-killed-or-wounded/246502",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 4,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-12-09-budget-2027-spm-leak-and-reform-push-keep-dewan-rakyat-buzzing-throughout-the-meet",
-      "category": "malaysia",
-      "headline": "Budget 2027, SPM leak and reform push keep Dewan Rakyat buzzing throughout the meeting",
-      "summary": "Key points: KUALA LUMPUR, Dec 9 — Debates on Budget 2027, the cost of living, education reforms, national security and public welfar...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-12-09T08:37:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/09/budget-2027-spm-leak-and-reform-push-keep-dewan-rakyat-buzzing-throughout-the-meeting/246501",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-12-09-fake-plates-fail-to-stop-arrest-of-11-suspects-linked-to-cable-theft-in-fatal-iska",
-      "category": "malaysia",
-      "headline": "Fake plates fail to stop arrest of 11 suspects linked to cable theft in fatal Iskandar Puteri hit-and-run",
-      "summary": "Key points: KUALA LUMPUR, Dec 9 — Police arrested 11 suspected cable thieves in Johor despite their attempts to evade capture using...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-12-09T08:33:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/09/fake-plates-fail-to-stop-arrest-of-11-suspects-linked-to-cable-theft-in-fatal-iskandar-puteri-hit-and-run/246499",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-12-09-inspired-by-yosemite-and-yellowstone-penang-hill-moves-to-set-up-foundation-to-fun",
-      "category": "malaysia",
-      "headline": "Inspired by Yosemite and Yellowstone, Penang Hill moves to set up foundation to fund conservation and research",
-      "summary": "Key points: GEORGE TOWN, Dec 9 — Penang Hill Corporation (PHC) is seeking the state government’s final approval to set up the Penang...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-12-09T07:00:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/09/inspired-by-yosemite-and-yellowstone-penang-hill-moves-to-set-up-foundation-to-fund-conservation-and-research/246472",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-12-09-from-silent-vigils-to-a-parliamentary-majority-how-serbia-s-students-brought-down-",
-      "category": "world",
-      "headline": "From silent vigils to a parliamentary majority: How Serbia’s students brought down Vucic",
-      "summary": "Key points: Unthinkable a few years ago, nationalist president Aleksandar Vucic’s admission of defeat in Serbia’s...",
-      "why_it_matters": "This is a global or regional development that may affect risk appetite, trade, energy, technology or geopolitics.",
-      "published_at": "2026-12-09T07:00:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail World",
-          "url": "https://www.malaymail.com/news/world/2026/12/09/from-silent-vigils-to-a-parliamentary-majority-how-serbias-students-brought-down-vucic/246466",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 4,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-12-09-from-221-000-to-12-000-bethlehem-hotel-guests-plunge-as-middle-east-wars-keep-tour",
-      "category": "world",
-      "headline": "From 221,000 to 12,000: Bethlehem hotel guests plunge as Middle East wars keep tourists away",
-      "summary": "Key points: Tour guide Imad Abu Hanna used to show foreign pilgrims around Bethlehem but with wars keeping them a...",
-      "why_it_matters": "This is a global or regional development that may affect risk appetite, trade, energy, technology or geopolitics.",
-      "published_at": "2026-12-09T07:00:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail World",
-          "url": "https://www.malaymail.com/news/world/2026/12/09/from-221000-to-12000-bethlehem-hotel-guests-plunge-as-middle-east-wars-keep-tourists-away/246431",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 4,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-12-09-inherently-cruel-or-a-working-class-tradition-britain-s-greyhound-racing-faces-an-",
-      "category": "world",
-      "headline": "‘Inherently cruel’ or a working-class tradition? Britain's greyhound racing faces an uncertain future in its centenary year",
-      "summary": "Key points: A line of greyhounds bolt out of the starting traps and hare around the track, in a century-old sport...",
-      "why_it_matters": "This is a global or regional development that may affect risk appetite, trade, energy, technology or geopolitics.",
-      "published_at": "2026-12-09T07:00:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail World",
-          "url": "https://www.malaymail.com/news/world/2026/12/09/inherently-cruel-or-a-working-class-tradition-britains-greyhound-racing-faces-an-uncertain-future-in-its-centenary-year/246426",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 4,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-12-08-malaysia-s-pragmatic-approach-strengthens-ties-with-singapore-academician-bernama",
-      "category": "malaysia",
-      "headline": "Malaysia’s Pragmatic Approach Strengthens Ties With Singapore – Academician - bernama",
-      "summary": "Key points: Malaysia’s Pragmatic Approach Strengthens Ties With Singapore – Academician bernama",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-12-08T23:02:06+08:00",
-      "source_links": [
-        {
-          "name": "BERNAMA via Google News",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ySWJ0S0NjNTVFNlBTbmVHOG1LMzBYV0JJdG54NWY3RUVDZThEaFVHSEgtMVN2RHVvREFJQUNnVTFqRk5oRWhiM21ZV25oMVN1bWVUVGRyT2FjMUVjbFNvUUoyUmI?oc=5",
-          "publisher_type": "news"
-        },
-        {
-          "name": "X BERNAMA",
-          "url": "https://x.com/bernamadotcom",
-          "publisher_type": "social"
-        },
-        {
-          "name": "Facebook BERNAMA",
-          "url": "https://www.facebook.com/BernamaTV",
-          "publisher_type": "social"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-12-08-home-cooked-chicken-rice-in-a-vending-machine-how-an-ex-teacher-in-pasir-gudang-bu",
-      "category": "malaysia",
-      "headline": "Home-cooked chicken rice in a vending machine: How an ex-teacher in Pasir Gudang built a business under IPR",
-      "summary": "Key points: JOHOR BAHRU, Dec 8 — Participation in the People’s Income Initiative (IPR) programme has unlocked new income potential f...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-12-08T21:00:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/08/home-cooked-chicken-rice-in-a-vending-machine-how-an-ex-teacher-in-pasir-gudang-built-a-business-under-ipr/246470",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-12-08-punch-in-8am-leave-5pm-police-seize-freeze-over-rm82m-in-bust-of-gambling-app-make",
-      "category": "malaysia",
-      "headline": "‘Punch in 8am, leave 5pm’: Police seize, freeze over RM82m in bust of gambling app maker posing as normal company",
-      "summary": "Key points: KUALA LUMPUR, Dec 8 — Malaysian police have successfully seized and frozen assets worth more than RM82 million after bus...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-12-08T20:11:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/08/punch-in-8am-leave-5pm-police-seize-freeze-over-rm82m-in-bust-of-gambling-app-maker-posing-as-normal-company/246497",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-12-08-bukit-aman-cid-chief-58-interpol-red-notices-issued-for-wanted-gang-members-this-y",
-      "category": "malaysia",
-      "headline": "Bukit Aman CID chief: 58 Interpol Red Notices issued for wanted gang members this year, 18 arrested",
-      "summary": "Key points: KUALA LUMPUR, Dec 8 — Malaysian police had this year requested the International Criminal Police Organization (Interpol)...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-12-08T20:05:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/08/bukit-aman-cid-chief-58-interpol-red-notices-issued-for-wanted-gang-members-this-year-18-arrested/246496",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-12-08-dewan-rakyat-passes-bill-to-streamline-high-court-s-jurisdiction-over-cross-border",
-      "category": "malaysia",
-      "headline": "Dewan Rakyat passes Bill to streamline High Court’s jurisdiction over cross-border insolvency, maritime cases",
-      "summary": "Key points: KUALA LUMPUR, Dec 8 — The Dewan Rakyat today passed the Courts of Judicature (Amendment) Bill 2026 to strengthen and str...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-12-08T19:58:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/08/dewan-rakyat-passes-bill-to-streamline-high-courts-jurisdiction-over-cross-border-insolvency-maritime-cases/246495",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-12-08-you-won-t-be-safe-bukit-aman-cid-tells-gangs-as-cops-net-143-arrests-across-11-gro",
-      "category": "malaysia",
-      "headline": "‘You won’t be safe’: Bukit Aman CID tells gangs as cops net 143 arrests across 11 groups this year",
-      "summary": "Key points: KUALA LUMPUR, Dec 8 — Malaysian police today issued a stern message to those involved in gangsterism, saying that the po...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-12-08T19:21:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/08/you-wont-be-safe-bukit-aman-cid-tells-gangs-as-cops-net-143-arrests-across-11-groups-this-year/246494",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-12-08-bursa-malaysia-falls-for-sixth-straight-day-as-klci-drops-1-15pc-to-1-547-30-while",
-      "category": "markets_investment",
-      "headline": "Bursa Malaysia falls for sixth straight day as KLCI drops 1.15pc to 1,547.30 while regional markets rise",
-      "summary": "Key points: KUALA LUMPUR, Dec 8 — Bursa Malaysia’s benchmark index extended its losing streak to a sixth consecutive session, weighe...",
-      "why_it_matters": "This can influence markets, currency, rates, corporate earnings or investor positioning.",
-      "published_at": "2026-12-08T19:09:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Money",
-          "url": "https://www.malaymail.com/news/money/2026/12/08/bursa-malaysia-falls-for-sixth-straight-day-as-klci-drops-115pc-to-154730-while-regional-markets-rise/246491",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "malaysia",
-        "kuala lumpur",
-        "bursa",
-        "market"
-      ],
-      "importance": 4,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-12-08-ringgit-strengthens-against-us-dollar-and-regional-currencies-as-weak-us-jobs-data",
-      "category": "markets_investment",
-      "headline": "Ringgit strengthens against US dollar and regional currencies as weak US jobs data and Fitch’s assessment lift sentiment",
-      "summary": "Key points: KUALA LUMPUR, Dec 8 — The ringgit ended higher against the US dollar and other major currencies as well as its regional...",
-      "why_it_matters": "This can influence markets, currency, rates, corporate earnings or investor positioning.",
-      "published_at": "2026-12-08T19:07:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Money",
-          "url": "https://www.malaymail.com/news/money/2026/12/08/ringgit-strengthens-against-us-dollar-and-regional-currencies-as-weak-us-jobs-data-and-fitchs-assessment-lift-sentiment/246490",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 4,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-12-08-court-of-appeal-upholds-order-for-three-men-to-repay-travel-agency-nearly-rm500-00",
-      "category": "malaysia",
-      "headline": "Court of Appeal upholds order for three men to repay travel agency nearly RM500,000 over cancelled umrah flights",
-      "summary": "Key points: Three former directors and shareholders of a tourism company, including Datuk Fathul Bari Mat Jahya,...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-12-08T18:57:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/08/court-of-appeal-upholds-order-for-three-men-to-repay-travel-agency-nearly-rm500000-over-cancelled-umrah-flights/246489",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-12-08-malaysia-never-received-us-150m-loan-from-singapore-for-sabah-sarawak-development-",
-      "category": "malaysia",
-      "headline": "Malaysia never received US$150m loan from Singapore for Sabah, Sarawak development under MA63, says minister",
-      "summary": "Key points: KUALA LUMPUR, Dec 8 — The Malaysian government has never obtained a US$150 million loan from the Singapore government fo...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-12-08T18:50:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/08/malaysia-never-received-us150m-loan-from-singapore-for-sabah-sarawak-development-under-ma63-says-minister/246488",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-12-08-police-nab-man-with-178kg-of-syabu-worth-nearly-rm9m-after-car-chase-in-lipis",
-      "category": "malaysia",
-      "headline": "Police nab man with 178kg of syabu worth nearly RM9m after car chase in Lipis",
-      "summary": "Key points: Police arrested a man and seized 178 kilogrammes (kg) of syabu worth an estimated RM8.89 million follow...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-12-08T18:22:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/08/police-nab-man-with-178kg-of-syabu-worth-nearly-rm9m-after-car-chase-in-lipis/246486",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-12-08-zambry-seven-in-10-employed-fresh-graduates-land-jobs-in-their-fields-but-just-as-",
-      "category": "malaysia",
-      "headline": "Zambry: Seven in 10 employed fresh graduates land jobs in their fields, but just as many earn RM3,000 or less monthly",
-      "summary": "Key points: KUALA LUMPUR, Dec 8 — The employability rate of graduates from the country’s higher education institutions (IPTs) has re...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-12-08T18:09:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/08/zambry-seven-in-10-employed-fresh-graduates-land-jobs-in-their-fields-but-just-as-many-earn-rm3000-or-less-monthly/246485",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-12-08-pac-flags-five-systemic-weaknesses-in-govt-procurement-and-spending-warns-of-furth",
-      "category": "malaysia",
-      "headline": "PAC flags five systemic weaknesses in govt procurement and spending, warns of further financial losses",
-      "summary": "Key points: KUALA LUMPUR, Dec 8 — The Public Accounts Committee (PAC) has identified five systemic weaknesses that recurred in gover...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-12-08T17:47:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/08/pac-flags-five-systemic-weaknesses-in-govt-procurement-and-spending-warns-of-further-financial-losses/246484",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-12-08-court-rejects-shamsul-iskandar-s-bid-for-permanent-return-of-passport-allows-tempo",
-      "category": "malaysia",
-      "headline": "Court rejects Shamsul Iskandar’s bid for permanent return of passport, allows temporary release until Jan 25",
-      "summary": "Key points: KUALA LUMPUR, Dec 8 — The Sessions Court today dismissed an application by former senior political secretary to the Prim...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-12-08T17:42:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/08/court-rejects-shamsul-iskandars-bid-for-permanent-return-of-passport-allows-temporary-release-until-jan-25/246483",
           "publisher_type": "news"
         }
       ],
