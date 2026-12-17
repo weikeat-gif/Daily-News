@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-18T00:16:57+08:00",
+  "generated_at": "2026-12-18T04:56:53+08:00",
   "timezone": "Asia/Kuala_Lumpur",
   "refresh_interval_hours": 4,
   "stories": [
     {
-      "id": "2026-12-17-lutnick-says-alice-huang-chinese-businesswoman-in-nvidia-scandal-will-soon-be-indi",
-      "category": "world",
-      "headline": "Lutnick says Alice Huang, Chinese businesswoman in Nvidia scandal, will soon be indicted",
-      "summary": "Key points: “I think these are coming very, very soon,” the US commerce secretary said during opening remarks to the Senate Banking Committee.",
-      "why_it_matters": "This is a global or regional development that may affect risk appetite, trade, energy, technology or geopolitics.",
-      "published_at": "2026-12-17T23:28:00+08:00",
+      "id": "2026-12-18-nvidia-shares-jump-as-lutnick-defends-china-chip-controls",
+      "category": "markets_investment",
+      "headline": "Nvidia shares jump as Lutnick defends China chip controls",
+      "summary": "Key points: The rally reflected hopes that the AI bellwether could navigate a widening national security scandal without jeopardising its leadership in advanced chips.",
+      "why_it_matters": "This can influence markets, currency, rates, corporate earnings or investor positioning.",
+      "published_at": "2026-12-18T04:49:33+08:00",
       "source_links": [
         {
           "name": "CNA Latest",
-          "url": "https://www.channelnewsasia.com/world/alice-huang-nvidia-megaspeed-says-howard-lutnick-indicted-soon-6723561",
+          "url": "https://www.channelnewsasia.com/business/nvidia-shares-jump-lutnick-defends-china-chip-controls-6723681",
           "publisher_type": "news"
         },
         {
@@ -31,36 +31,6 @@
         "latest update"
       ],
       "importance": 4,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-12-17-hctm-performs-malaysia-s-first-endoscopic-gastric-bypass-stent-procedure-bernama",
-      "category": "malaysia",
-      "headline": "HCTM Performs Malaysia's First Endoscopic Gastric Bypass Stent Procedure - Bernama",
-      "summary": "Key points: HCTM Performs Malaysia's First Endoscopic Gastric Bypass Stent Procedure Bernama",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-12-17T22:58:21+08:00",
-      "source_links": [
-        {
-          "name": "BERNAMA via Google News",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oSlBlV1ZwRUJQVFpTbGtzbm4zLWV5TW40YXZWeERiOG1mWGZlYUJpMklsLVkzU2dWMkZ5MDZGY1Y2UkVpajI2WnB0WU9QRGdPQU5WV2ZaMVExUQ?oc=5",
-          "publisher_type": "news"
-        },
-        {
-          "name": "X BERNAMA",
-          "url": "https://x.com/bernamadotcom",
-          "publisher_type": "social"
-        },
-        {
-          "name": "Facebook BERNAMA",
-          "url": "https://www.facebook.com/BernamaTV",
-          "publisher_type": "social"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
       "confidence": "reported_unconfirmed"
     },
     {
@@ -1230,6 +1200,26 @@
         {
           "name": "Malay Mail Malaysia",
           "url": "https://www.malaymail.com/news/malaysia/2026/12/17/pm-anwar-says-a-few-bad-apples-should-not-tarnish-entire-civil-service-pledges-support-for-honest-officers/247512",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-12-17-langkawi-airport-temporarily-closes-runway-after-training-aircraft-accident",
+      "category": "malaysia",
+      "headline": "Langkawi airport temporarily closes runway after training aircraft accident",
+      "summary": "Key points: KUALA LUMPUR, Dec 17 — The runway at Langkawi International Airport has been temporarily closed following an incident in...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-12-17T11:55:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/17/langkawi-airport-temporarily-closes-runway-after-training-aircraft-accident/247509",
           "publisher_type": "news"
         }
       ],
