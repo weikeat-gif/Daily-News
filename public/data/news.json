@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-19T02:38:28+08:00",
+  "generated_at": "2026-12-19T06:38:05+08:00",
   "timezone": "Asia/Kuala_Lumpur",
   "refresh_interval_hours": 4,
   "stories": [
     {
-      "id": "2026-12-19-mangione-arrives-in-court-for-sentencing-in-health-insurance-ceo-killing-case",
+      "id": "2026-12-19-commentary-the-un-can-t-agree-on-a-new-secretary-general-that-deadlock-matters-for",
       "category": "world",
-      "headline": "Mangione arrives in court for sentencing in health insurance CEO killing case",
-      "summary": "Key points: CNA Latest reports that Mangione arrives in court for sentencing in health insurance CEO killing case.",
+      "headline": "Commentary: The UN can’t agree on a new secretary general – that deadlock matters for the world",
+      "summary": "Key points: The apparent powerlessness of the United Nations is often lamented, but the top job is not a symbolic position amid unprecedented interstate conflict, says this think tank researcher.",
       "why_it_matters": "This is a global or regional development that may affect risk appetite, trade, energy, technology or geopolitics.",
-      "published_at": "2026-12-19T02:11:19+08:00",
+      "published_at": "2026-12-19T06:00:00+08:00",
       "source_links": [
         {
           "name": "CNA Latest",
-          "url": "https://www.channelnewsasia.com/world/luigi-mangione-murder-case-sentencing-6726111",
+          "url": "https://www.channelnewsasia.com/commentary/united-nations-secretary-general-deadlock-matters-world-6725331",
           "publisher_type": "news"
         },
         {
@@ -720,36 +720,6 @@
       "confidence": "reported_unconfirmed"
     },
     {
-      "id": "2026-12-18-nam-news-network-nnn-india-seeks-stronger-ties-with-malaysia-ahead-of-70th-diploma",
-      "category": "malaysia",
-      "headline": "Nam News Network (NNN) - India Seeks Stronger Ties With Malaysia Ahead Of 70th Diplomatic Anniversary - Bernama",
-      "summary": "Key points: Nam News Network (NNN) - India Seeks Stronger Ties With Malaysia Ahead Of 70th Diplomatic Anniversary Bernama",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-12-18T14:58:41+08:00",
-      "source_links": [
-        {
-          "name": "BERNAMA via Google News",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9teFk2ZkcxR2k4YS1qSVhGNHhZMlB6QjlLQXRKcE1IMWg2NUU5YnVzWk5TOFVjNF9jN3d4YUFseEtiVTV2a1hvM2hiRFFEeTMxMmRnblIwRWt3MEVhZWc?oc=5",
-          "publisher_type": "news"
-        },
-        {
-          "name": "X BERNAMA",
-          "url": "https://x.com/bernamadotcom",
-          "publisher_type": "social"
-        },
-        {
-          "name": "Facebook BERNAMA",
-          "url": "https://www.facebook.com/BernamaTV",
-          "publisher_type": "social"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
       "id": "2026-12-18-full-speed-ahead-penang-port-s-5g-upgrade-sets-stage-for-ai-powered-future",
       "category": "markets_investment",
       "headline": "Full speed ahead: Penang Port’s 5G upgrade sets stage for AI-powered future",
@@ -1233,6 +1203,26 @@
         {
           "name": "Malay Mail Malaysia",
           "url": "https://www.malaymail.com/news/malaysia/2026/12/18/school-food-contracts-worth-rm132b-under-scrutiny-as-macc-questions-20-over-alleged-tender-cartel/247650",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-12-18-pas-confirms-talks-on-snap-polls-in-four-states-but-leaders-divided-on-necessity",
+      "category": "malaysia",
+      "headline": "PAS confirms talks on snap polls in four states, but leaders divided on necessity",
+      "summary": "Key points: KUALA LUMPUR, Dec 18 — PAS has discussed the possibility of calling early state elections in Kedah, Perlis, Terengganu,...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-12-18T11:10:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/18/pas-confirms-talks-on-snap-polls-in-four-states-but-leaders-divided-on-necessity/247646",
           "publisher_type": "news"
         }
       ],
