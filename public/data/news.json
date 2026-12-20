@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-20T05:53:04+08:00",
+  "generated_at": "2026-12-20T08:28:26+08:00",
   "timezone": "Asia/Kuala_Lumpur",
   "refresh_interval_hours": 4,
   "stories": [
     {
-      "id": "2026-12-20-melania-trump-demands-apology-from-lawmaker-over-epstein-comments",
+      "id": "2026-12-20-one-building-one-cocktail-at-a-time-the-singaporean-father-and-son-taking-their-cr",
       "category": "world",
-      "headline": "Melania Trump demands apology from lawmaker over Epstein comments",
-      "summary": "Key points: CNA Latest reports that Melania Trump demands apology from lawmaker over Epstein comments.",
+      "headline": "One building, one cocktail at a time: The Singaporean father and son taking their creativity abroad",
+      "summary": "Key points: Architect Sim Boon Yang and his son Aidan Sim, bar manager at Prada’s Mi Shang in Shanghai, share more than a taste for adventure. Despite their very different professions, both believe that creativity thrives within limitations.",
       "why_it_matters": "This is a global or regional development that may affect risk appetite, trade, energy, technology or geopolitics.",
-      "published_at": "2026-12-20T05:35:36+08:00",
+      "published_at": "2026-12-20T07:00:02+08:00",
       "source_links": [
         {
           "name": "CNA Latest",
-          "url": "https://www.channelnewsasia.com/world/melania-trump-demand-apology-lawmaker-epstein-6727511",
+          "url": "https://www.channelnewsasia.com/luxury/people/sim-boon-yang-aidan-sim-architect-bartender-6719746",
           "publisher_type": "news"
         },
         {
@@ -25,6 +25,46 @@
           "name": "Facebook Channel NewsAsia",
           "url": "https://www.facebook.com/ChannelNewsAsia",
           "publisher_type": "social"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 4,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-12-20-face-value-malaysian-collectors-on-why-doll-heads-can-fetch-rm15-000",
+      "category": "malaysia",
+      "headline": "Face value: Malaysian collectors on why doll heads can fetch RM15,000",
+      "summary": "Key points: GEORGE TOWN, Dec 20 — A doll’s head with no hair and no body may not look like much, but in Japan’s collectible doll mar...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-12-20T07:00:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/20/face-value-malaysian-collectors-on-why-doll-heads-can-fetch-rm15000/246870",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-12-20-epstein-files-law-explained-why-congress-overrode-trump-and-what-victims-can-now-d",
+      "category": "world",
+      "headline": "Epstein files law explained: Why Congress overrode Trump, and what victims can now do",
+      "summary": "Key points: The Epstein Files Transparency Act II allows victims of Jeffrey Epstein, state prosecutors and US l...",
+      "why_it_matters": "This is a global or regional development that may affect risk appetite, trade, energy, technology or geopolitics.",
+      "published_at": "2026-12-20T07:00:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail World",
+          "url": "https://www.malaymail.com/news/world/2026/12/20/epstein-files-law-explained-why-congress-overrode-trump-and-what-victims-can-now-do/247781",
+          "publisher_type": "news"
         }
       ],
       "topics": [
@@ -1183,46 +1223,6 @@
         {
           "name": "Malay Mail World",
           "url": "https://www.malaymail.com/news/world/2026/12/19/trump-calls-taiwan-made-chips-made-in-china-amid-export-control-row/247747",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 4,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-12-18-ageing-populations-could-push-global-govt-debt-to-186pc-of-gdp-by-2070-s-p-warns",
-      "category": "markets_investment",
-      "headline": "Ageing populations could push global govt debt to 186pc of GDP by 2070, S&P warns",
-      "summary": "Key points: Ageing populations could push median net general government debt from 44 per cent of GDP today to 186...",
-      "why_it_matters": "This can influence markets, currency, rates, corporate earnings or investor positioning.",
-      "published_at": "2026-12-18T21:00:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Money",
-          "url": "https://www.malaymail.com/news/money/2026/12/18/ageing-populations-could-push-global-govt-debt-to-186pc-of-gdp-by-2070-sp-warns/247671",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 4,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-12-18-too-late-mercury-poisoning-devastates-indigenous-community-in-bolivia",
-      "category": "world",
-      "headline": "‘Too late’: Mercury poisoning devastates Indigenous community in Bolivia",
-      "summary": "Key points: As a child, Milton Game fished in the Beni river, in the heart of the Bolivian Amazon.",
-      "why_it_matters": "This is a global or regional development that may affect risk appetite, trade, energy, technology or geopolitics.",
-      "published_at": "2026-12-18T21:00:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail World",
-          "url": "https://www.malaymail.com/news/world/2026/12/18/too-late-mercury-poisoning-devastates-indigenous-community-in-bolivia/247662",
           "publisher_type": "news"
         }
       ],
