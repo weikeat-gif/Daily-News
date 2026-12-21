@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-22T00:38:09+08:00",
+  "generated_at": "2026-12-22T07:27:21+08:00",
   "timezone": "Asia/Kuala_Lumpur",
   "refresh_interval_hours": 4,
   "stories": [
     {
-      "id": "2026-12-22-india-to-make-air-india-crash-investigation-report-public-minister",
+      "id": "2026-12-22-the-future-of-moisturisers-looks-like-water-but-are-they-as-effective-as-rich-face",
       "category": "world",
-      "headline": "India to make Air India crash investigation report public: minister",
-      "summary": "Key points: The decision, announced by an Indian aviation official, came a week after India's Supreme Court requested the report to be submitted privately.",
+      "headline": "The future of moisturisers looks like water – but are they as effective as rich face creams?",
+      "summary": "Key points: Can these barely-there formulas really hydrate skin as effectively as rich face creams? Dermatologists and skincare experts weigh in.",
       "why_it_matters": "This is a global or regional development that may affect risk appetite, trade, energy, technology or geopolitics.",
-      "published_at": "2026-12-22T00:26:42+08:00",
+      "published_at": "2026-12-22T07:16:44+08:00",
       "source_links": [
         {
           "name": "CNA Latest",
-          "url": "https://www.channelnewsasia.com/world/air-india-plane-crash-investigation-report-public-6730276",
+          "url": "https://www.channelnewsasia.com/lifestyle/style-beauty/watery-moisturisers-vs-rich-face-creams-6591661",
           "publisher_type": "news"
         },
         {
@@ -25,6 +25,46 @@
           "name": "Facebook Channel NewsAsia",
           "url": "https://www.facebook.com/ChannelNewsAsia",
           "publisher_type": "social"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 4,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-12-22-experience-comes-at-a-price-malaysian-smes-weigh-the-cost-of-keeping-workers-past-",
+      "category": "malaysia",
+      "headline": "Experience comes at a price: Malaysian SMEs weigh the cost of keeping workers past 60 under National Ageing Blueprint",
+      "summary": "Key points: KUALA LUMPUR, Dec 22 — As the government rolls out its National Ageing Blueprint (NAB) 2045, small and medium enterprise...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-12-22T07:00:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/22/experience-comes-at-a-price-malaysian-smes-weigh-the-cost-of-keeping-workers-past-60-under-national-ageing-blueprint/247699",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-12-22-hackers-turn-ai-tools-built-for-defenders-into-burglar-s-kits-fuelling-wave-of-glo",
+      "category": "world",
+      "headline": "Hackers turn AI tools built for defenders into ‘burglar’s kits’, fuelling wave of global cyberattacks",
+      "summary": "Key points: Little-known AI-powered tools originally designed to help cybersecurity professionals test and defe...",
+      "why_it_matters": "This is a global or regional development that may affect risk appetite, trade, energy, technology or geopolitics.",
+      "published_at": "2026-12-22T07:00:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail World",
+          "url": "https://www.malaymail.com/news/world/2026/12/22/hackers-turn-ai-tools-built-for-defenders-into-burglars-kits-fuelling-wave-of-global-cyberattacks/247972",
+          "publisher_type": "news"
         }
       ],
       "topics": [
@@ -400,6 +440,36 @@
       "confidence": "reported_unconfirmed"
     },
     {
+      "id": "2026-12-21-anwar-king-consents-to-khaled-nordin-replacing-zahid-as-dpm-retaining-bn-ministers",
+      "category": "malaysia",
+      "headline": "Anwar: King consents to Khaled Nordin replacing Zahid as DPM, retaining BN ministers amid Cabinet reshuffle - The Edge Malaysia",
+      "summary": "Key points: Anwar: King consents to Khaled Nordin replacing Zahid as DPM, retaining BN ministers amid Cabinet reshuffle The Edge Malaysia",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-12-21T17:19:48+08:00",
+      "source_links": [
+        {
+          "name": "The Edge Malaysia via Google News",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBxN0t2UGZpRTdxWHg3TjkxeHZKd3dvWUtpTEVVNVBYMFI5cUFReXFqak5PVEtaUUVMLXVqU0lqeHlJT25OdzU5VzlyS2xuRlJ2?oc=5",
+          "publisher_type": "news"
+        },
+        {
+          "name": "X The Edge Malaysia",
+          "url": "https://x.com/theedgemalaysia",
+          "publisher_type": "social"
+        },
+        {
+          "name": "Facebook The Edge Malaysia",
+          "url": "https://www.facebook.com/theedgemalaysia",
+          "publisher_type": "social"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
       "id": "2026-12-21-mohamed-khaled-nordin-replaces-zahid-as-deputy-pm-with-king-s-consent-says-anwar",
       "category": "malaysia",
       "headline": "Mohamed Khaled Nordin replaces Zahid as deputy PM with King’s consent, says Anwar",
@@ -614,36 +684,6 @@
           "name": "Malay Mail Malaysia",
           "url": "https://www.malaymail.com/news/malaysia/2026/12/21/hotter-drier-days-ahead-as-el-nino-threatens-to-cut-rainfall-by-up-to-60pc/247998",
           "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-12-21-barisan-nasional-s-exit-will-leave-vacancies-at-12-ministries-pm-s-department-the-",
-      "category": "malaysia",
-      "headline": "Barisan Nasional’s exit will leave vacancies at 12 ministries, PM's Department - The Edge Malaysia",
-      "summary": "Key points: Barisan Nasional’s exit will leave vacancies at 12 ministries, PM's Department The Edge Malaysia",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-12-21T15:04:37+08:00",
-      "source_links": [
-        {
-          "name": "The Edge Malaysia via Google News",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1WOTQtcUpfTEpOMnVKbDFCQXEzamdiV20yZTZHWVdPMVB3RjdPRVZHVkdMVFpldTBWcW82ck1ZOGR6TGRhcDIzSW5EYkk3WHJX?oc=5",
-          "publisher_type": "news"
-        },
-        {
-          "name": "X The Edge Malaysia",
-          "url": "https://x.com/theedgemalaysia",
-          "publisher_type": "social"
-        },
-        {
-          "name": "Facebook The Edge Malaysia",
-          "url": "https://www.facebook.com/theedgemalaysia",
-          "publisher_type": "social"
         }
       ],
       "topics": [
@@ -1186,46 +1226,6 @@
         {
           "name": "Malay Mail Money",
           "url": "https://www.malaymail.com/news/money/2026/12/21/ringgit-opens-lower-against-us-dollar-as-oil-near-us90/247943",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 4,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-12-21-bera-fishing-accident-strong-currents-sweep-21-year-old-away-despite-uncle-s-rescu",
-      "category": "malaysia",
-      "headline": "Bera fishing accident: Strong currents sweep 21-year-old away despite uncle’s rescue attempt",
-      "summary": "Key points: A man drowned while setting a fishing net in Sungai Serting, near Felda Tembangau 02, Kemayan, Bera, y...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-12-21T09:15:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/21/bera-fishing-accident-strong-currents-sweep-21-year-old-away-despite-uncles-rescue-attempt/247942",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-12-21-fourth-tanker-hit-by-drone-attacks-off-iraq-as-strait-of-hormuz-tensions-persist",
-      "category": "markets_investment",
-      "headline": "Fourth tanker hit by drone attacks off Iraq as Strait of Hormuz tensions persist",
-      "summary": "Key points: An oil tanker was targeted on Sunday off the coast of Iraq in a drone attack “of unknown origin” that...",
-      "why_it_matters": "This can influence markets, currency, rates, corporate earnings or investor positioning.",
-      "published_at": "2026-12-21T09:11:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail World",
-          "url": "https://www.malaymail.com/news/world/2026/12/21/fourth-tanker-hit-by-drone-attacks-off-iraq-as-strait-of-hormuz-tensions-persist/247941",
           "publisher_type": "news"
         }
       ],
