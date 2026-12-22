@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-22T21:29:39+08:00",
+  "generated_at": "2026-12-23T04:12:27+08:00",
   "timezone": "Asia/Kuala_Lumpur",
   "refresh_interval_hours": 4,
   "stories": [
     {
-      "id": "2026-12-22-hong-kong-s-jimmy-lai-hospitalised",
-      "category": "world",
-      "headline": "Hong Kong's Jimmy Lai hospitalised",
-      "summary": "Key points: A source confirmed to AFP on Tuesday (Dec 22) that the 79-year-old had been admitted to Queen Mary Hospital on Hong Kong island.",
-      "why_it_matters": "This is a global or regional development that may affect risk appetite, trade, energy, technology or geopolitics.",
-      "published_at": "2026-12-22T21:04:00+08:00",
+      "id": "2026-12-23-dollar-slips-ahead-of-pce-inflation-data",
+      "category": "markets_investment",
+      "headline": "Dollar slips ahead of PCE inflation data",
+      "summary": "Key points: CNA Latest reports that Dollar slips ahead of PCE inflation data.",
+      "why_it_matters": "This can influence markets, currency, rates, corporate earnings or investor positioning.",
+      "published_at": "2026-12-23T03:49:35+08:00",
       "source_links": [
         {
           "name": "CNA Latest",
-          "url": "https://www.channelnewsasia.com/east-asia/jimmy-lai-hospitalised-hong-kong-health-issues-6732146",
+          "url": "https://www.channelnewsasia.com/business/dollar-slips-ahead-pce-inflation-data-6730941",
           "publisher_type": "news"
         },
         {
@@ -25,26 +25,6 @@
           "name": "Facebook Channel NewsAsia",
           "url": "https://www.facebook.com/ChannelNewsAsia",
           "publisher_type": "social"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 4,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-12-22-argentina-holds-its-breath-as-landmark-maradona-death-verdict-approaches",
-      "category": "world",
-      "headline": "Argentina holds its breath as landmark Maradona death verdict approaches",
-      "summary": "Key points: SAN ISIDRO, Dec 22 — Did Diego Maradona die of natural causes, or was the Argentine football legend killed by the neglig...",
-      "why_it_matters": "This is a global or regional development that may affect risk appetite, trade, energy, technology or geopolitics.",
-      "published_at": "2026-12-22T21:00:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail World",
-          "url": "https://www.malaymail.com/news/world/2026/12/22/argentina-holds-its-breath-as-landmark-maradona-death-verdict-approaches/248080",
-          "publisher_type": "news"
         }
       ],
       "topics": [
@@ -72,6 +52,26 @@
       ],
       "importance": 4,
       "confidence": "verified"
+    },
+    {
+      "id": "2026-12-22-argentina-holds-its-breath-as-landmark-maradona-death-verdict-approaches",
+      "category": "world",
+      "headline": "Argentina holds its breath as landmark Maradona death verdict approaches",
+      "summary": "Key points: SAN ISIDRO, Dec 22 — Did Diego Maradona die of natural causes, or was the Argentine football legend killed by the neglig...",
+      "why_it_matters": "This is a global or regional development that may affect risk appetite, trade, energy, technology or geopolitics.",
+      "published_at": "2026-12-22T21:00:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail World",
+          "url": "https://www.malaymail.com/news/world/2026/12/22/argentina-holds-its-breath-as-landmark-maradona-death-verdict-approaches/248080",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 4,
+      "confidence": "reported_unconfirmed"
     },
     {
       "id": "2026-12-22-macc-nabs-chinese-woman-wanted-in-china-hands-her-over-to-beijing",
@@ -806,36 +806,6 @@
       "confidence": "reported_unconfirmed"
     },
     {
-      "id": "2026-12-22-rm200-mil-of-taxpayers-money-for-privatised-pos-malaysia-the-edge-malaysia",
-      "category": "malaysia",
-      "headline": "RM200 mil of taxpayers’ money for privatised Pos Malaysia - The Edge Malaysia",
-      "summary": "Key points: RM200 mil of taxpayers’ money for privatised Pos Malaysia The Edge Malaysia",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-12-22T15:00:00+08:00",
-      "source_links": [
-        {
-          "name": "The Edge Malaysia via Google News",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE84aW51QmlLc0dXWGlxU0pDRG1JS1lqSmQ0alNwUWNjcTlIb3RVeTFnbF92aXNPQ3lCLW8xMlZqejNFWnVwaWtNbzllWlBQVEp3?oc=5",
-          "publisher_type": "news"
-        },
-        {
-          "name": "X The Edge Malaysia",
-          "url": "https://x.com/theedgemalaysia",
-          "publisher_type": "social"
-        },
-        {
-          "name": "Facebook The Edge Malaysia",
-          "url": "https://www.facebook.com/theedgemalaysia",
-          "publisher_type": "social"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
       "id": "2026-12-22-china-condemns-new-us-chip-export-curbs-threatens-countermeasures",
       "category": "world",
       "headline": "China condemns new US chip export curbs, threatens countermeasures",
@@ -947,6 +917,36 @@
           "name": "Malay Mail Malaysia",
           "url": "https://www.malaymail.com/news/malaysia/2026/12/22/gold-shop-chain-founder-believed-held-at-klia-taken-to-bukit-amans-amla-office-over-investment-scam-probe/248096",
           "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-12-22-trading-disruptions-hit-local-brokerages-amid-cyber-threats-the-edge-malaysia",
+      "category": "malaysia",
+      "headline": "Trading disruptions hit local brokerages amid cyber threats - The Edge Malaysia",
+      "summary": "Key points: Trading disruptions hit local brokerages amid cyber threats The Edge Malaysia",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-12-22T13:23:06+08:00",
+      "source_links": [
+        {
+          "name": "The Edge Malaysia via Google News",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE45OHlNT3lGMlhuckEta2tlUndPTXAya1k2Q0RfaERLeXhUQmJITHhxbHNmQjRBWjhBWnlEUGxVNU5wTDI3VUFXNURSNklUeGFO?oc=5",
+          "publisher_type": "news"
+        },
+        {
+          "name": "X The Edge Malaysia",
+          "url": "https://x.com/theedgemalaysia",
+          "publisher_type": "social"
+        },
+        {
+          "name": "Facebook The Edge Malaysia",
+          "url": "https://www.facebook.com/theedgemalaysia",
+          "publisher_type": "social"
         }
       ],
       "topics": [
