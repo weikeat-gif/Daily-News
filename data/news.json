@@ -1,19 +1,39 @@
 {
-  "generated_at": "2026-12-23T04:12:27+08:00",
+  "generated_at": "2026-12-23T09:01:22+08:00",
   "timezone": "Asia/Kuala_Lumpur",
   "refresh_interval_hours": 4,
   "stories": [
     {
-      "id": "2026-12-23-dollar-slips-ahead-of-pce-inflation-data",
-      "category": "markets_investment",
-      "headline": "Dollar slips ahead of PCE inflation data",
-      "summary": "Key points: CNA Latest reports that Dollar slips ahead of PCE inflation data.",
-      "why_it_matters": "This can influence markets, currency, rates, corporate earnings or investor positioning.",
-      "published_at": "2026-12-23T03:49:35+08:00",
+      "id": "2026-12-23-why-is-epf-s-i-akaun-down-retirement-fund-restricts-access-over-cyber-threats",
+      "category": "malaysia",
+      "headline": "Why is EPF’s i-Akaun down? Retirement fund restricts access over cyber threats",
+      "summary": "Key points: KUALA LUMPUR, Dec 23 — The Employees Provident Fund (EPF) has temporarily restricted access to its i-Akaun platform and...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-12-23T08:52:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/23/why-is-epfs-i-akaun-down-retirement-fund-restricts-access-over-cyber-threats/248163",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-12-23-mls-cup-final-drew-1-298-million-viewers-league-says",
+      "category": "world",
+      "headline": "MLS Cup final drew 1.298 million viewers, league says",
+      "summary": "Key points: CNA Latest reports that MLS Cup final drew 1.298 million viewers, league says.",
+      "why_it_matters": "This is a global or regional development that may affect risk appetite, trade, energy, technology or geopolitics.",
+      "published_at": "2026-12-23T08:50:50+08:00",
       "source_links": [
         {
           "name": "CNA Latest",
-          "url": "https://www.channelnewsasia.com/business/dollar-slips-ahead-pce-inflation-data-6730941",
+          "url": "https://www.channelnewsasia.com/sport/mls-cup-final-drew-1298-million-viewers-league-says-6732986",
           "publisher_type": "news"
         },
         {
@@ -31,6 +51,129 @@
         "latest update"
       ],
       "importance": 4,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-12-23-may-allah-grant-him-strength-anwar-reaches-across-political-divide-after-takiyuddi",
+      "category": "malaysia",
+      "headline": "‘May Allah grant him strength’: Anwar reaches across political divide after Takiyuddin’s motorcycle crash",
+      "summary": "Key points: KUALA LUMPUR, Dec 23 — Prime Minister Datuk Seri Anwar Ibrahim has wished Kota Bharu Member of Parliament Datuk Seri Tak...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-12-23T08:44:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/23/may-allah-grant-him-strength-anwar-reaches-across-political-divide-after-takiyuddins-motorcycle-crash/248162",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-12-23-fourteen-days-12-bills-and-rm460b-how-malaysia-s-senate-wrapped-up-2026",
+      "category": "malaysia",
+      "headline": "Fourteen days, 12 Bills, and RM460b: How Malaysia’s Senate wrapped up 2026",
+      "summary": "Key points: KUALA LUMPUR, Dec 23 — Policy reforms affecting the lives of Malaysians, ranging from wider access to education and grea...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-12-23T08:38:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/23/fourteen-days-12-bills-and-rm460b-how-malaysias-senate-wrapped-up-2026/248161",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-12-23-forecasters-saw-it-coming-months-away-but-the-sheer-scale-of-this-el-ni-o-is-still",
+      "category": "world",
+      "headline": "Forecasters saw it coming months away, but the sheer scale of this El Niño is still shocking",
+      "summary": "Key points: This week’s deadly floods in Ecuador and Tanzania, drought emergency in Fiji and unusual warmth in Thail...",
+      "why_it_matters": "This is a global or regional development that may affect risk appetite, trade, energy, technology or geopolitics.",
+      "published_at": "2026-12-23T07:00:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail World",
+          "url": "https://www.malaymail.com/news/world/2026/12/23/forecasters-saw-it-coming-months-away-but-the-sheer-scale-of-this-el-nino-is-still-shocking/248094",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 4,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-12-23-malaysia-s-cyber-threat-alert-what-waspada-means-for-online-banking-atm-services-a",
+      "category": "malaysia",
+      "headline": "Malaysia’s cyber threat alert: What ‘Waspada’ means for online banking, ATM services, and your money",
+      "summary": "Key points: KUALA LUMPUR, Dec 23 — Malaysia will raise its national cyber threat level from Sederhana (Moderate) to Waspada (Caution...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-12-23T07:00:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/23/malaysias-cyber-threat-alert-what-waspada-means-for-online-banking-atm-services-and-your-money/248153",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "malaysia",
+        "kuala lumpur",
+        "bank",
+        "rate"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-12-23-from-jokes-to-trauma-how-normalised-behaviour-can-fuel-sexual-harassment",
+      "category": "malaysia",
+      "headline": "From jokes to trauma: How normalised behaviour can fuel sexual harassment",
+      "summary": "Key points: KUALA LUMPUR, Dec 23 — Sexual harassment is not simply a matter of individuals failing to respect others’ personal bound...",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-12-23T07:00:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/23/from-jokes-to-trauma-how-normalised-behaviour-can-fuel-sexual-harassment/248092",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-12-23-penang-hotels-eye-up-to-90pc-occupancy-through-year-end-as-festive-crowds-roll-in",
+      "category": "malaysia",
+      "headline": "Penang hotels eye up to 90pc occupancy through year-end as festive crowds roll in",
+      "summary": "Key points: GEORGE TOWN, Dec 23 — Penang hotels are expecting occupancy rates of up to 90 per cent through to the end of the year.",
+      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
+      "published_at": "2026-12-23T07:00:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail Malaysia",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/23/penang-hotels-eye-up-to-90pc-occupancy-through-year-end-as-festive-crowds-roll-in/247440",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 3,
       "confidence": "reported_unconfirmed"
     },
     {
@@ -1096,149 +1239,6 @@
         "latest update"
       ],
       "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-12-22-tengku-permaisuri-selangor-named-peta-asia-s-2026-person-of-the-year",
-      "category": "malaysia",
-      "headline": "Tengku Permaisuri Selangor named Peta Asia’s 2026 Person of the Year",
-      "summary": "Key points: KUALA LUMPUR, Dec 22 — Tengku Permaisuri Selangor Tengku Permaisuri Norashikin has been named People for the Ethical Tre...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-12-22T11:06:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/22/tengku-permaisuri-selangor-named-peta-asias-2026-person-of-the-year/248074",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-12-22-selangor-queen-named-peta-asia-s-2026-person-of-the-year",
-      "category": "malaysia",
-      "headline": "Selangor Queen named Peta Asia’s 2026 Person of the Year",
-      "summary": "Key points: KUALA LUMPUR, Dec 22 — Tengku Permaisuri Selangor Tengku Permaisuri Norashikin has been named People for the Ethical Tre...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-12-22T11:06:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/22/selangor-queen-named-peta-asias-2026-person-of-the-year/248074",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-12-22-khaled-nordin-a-no-show-at-istana-negara-for-deputy-pm-swearing-in",
-      "category": "malaysia",
-      "headline": "Khaled Nordin a no-show at Istana Negara for deputy PM swearing-in",
-      "summary": "Key points: KUALA LUMPUR, Dec 22 — Umno vice-president Datuk Seri Mohamed Khaled Nordin did not attend his scheduled swearing-in as...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-12-22T10:42:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/22/khaled-nordin-a-no-show-at-istana-negara-for-deputy-pm-swearing-in/248072",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-12-22-bursa-malaysia-slips-below-1-510-as-profit-taking-weighs-on-early-trade",
-      "category": "markets_investment",
-      "headline": "Bursa Malaysia slips below 1,510 as profit-taking weighs on early trade",
-      "summary": "Key points: KUALA LUMPUR, Dec 22 — Bursa Malaysia continued its downward trend in early trading today, amid mild profit-taking and d...",
-      "why_it_matters": "This can influence markets, currency, rates, corporate earnings or investor positioning.",
-      "published_at": "2026-12-22T10:01:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Money",
-          "url": "https://www.malaymail.com/news/money/2026/12/22/bursa-malaysia-slips-below-1510-as-profit-taking-weighs-on-early-trade/248069",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "malaysia",
-        "kuala lumpur",
-        "bursa",
-        "war"
-      ],
-      "importance": 4,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-12-22-ikea-customer-data-stolen-in-cyberattack-on-third-party-provider",
-      "category": "world",
-      "headline": "Ikea customer data stolen in cyberattack on third-party provider",
-      "summary": "Key points: Swedish furniture retailer Ikea confirmed on Monday that customer data had been accessed and download...",
-      "why_it_matters": "This is a global or regional development that may affect risk appetite, trade, energy, technology or geopolitics.",
-      "published_at": "2026-12-22T09:58:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail World",
-          "url": "https://www.malaymail.com/news/world/2026/12/22/ikea-customer-data-stolen-in-cyberattack-on-third-party-provider/248068",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 4,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-12-22-johan-merican-takes-oath-as-senator-clearing-way-for-finance-minister-role",
-      "category": "malaysia",
-      "headline": "Johan Merican takes oath as senator, clearing way for finance minister role",
-      "summary": "Key points: KUALA LUMPUR, Dec 22 — Tan Sri Johan Mahmood Merican, who was announced as the new Finance Minister yesterday, took his...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-12-22T09:51:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/22/johan-merican-takes-oath-as-senator-clearing-way-for-finance-minister-role/248067",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-12-22-musk-s-spacex-shares-land-in-trump-accounts-for-us-children",
-      "category": "markets_investment",
-      "headline": "Musk’s SpaceX shares land in Trump Accounts for US children",
-      "summary": "Key points: PALM BEACH, Dec 22 — Shares in Elon Musk’s SpaceX landed on Monday in so-called “Trump Accounts” for American children,...",
-      "why_it_matters": "This can influence markets, currency, rates, corporate earnings or investor positioning.",
-      "published_at": "2026-12-22T09:20:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Money",
-          "url": "https://www.malaymail.com/news/money/2026/12/22/musks-spacex-shares-land-in-trump-accounts-for-us-children/248062",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 4,
       "confidence": "reported_unconfirmed"
     }
   ]
