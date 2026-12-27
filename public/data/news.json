@@ -1,8 +1,38 @@
 {
-  "generated_at": "2026-12-27T22:14:05+08:00",
+  "generated_at": "2026-12-28T03:26:13+08:00",
   "timezone": "Asia/Kuala_Lumpur",
   "refresh_interval_hours": 4,
   "stories": [
+    {
+      "id": "2026-12-28-houthis-say-18-killed-in-strike-on-taiz-yemen-govt-denies-blame",
+      "category": "world",
+      "headline": "Houthis say 18 killed in strike on Taiz, Yemen govt denies blame",
+      "summary": "Key points: The strike comes as Houthis tighten their siege of Taiz, where the Red Cross is seeking medical access and the UN says one million people are trapped.",
+      "why_it_matters": "This is a global or regional development that may affect risk appetite, trade, energy, technology or geopolitics.",
+      "published_at": "2026-12-28T03:08:46+08:00",
+      "source_links": [
+        {
+          "name": "CNA Latest",
+          "url": "https://www.channelnewsasia.com/world/houthi-kill-strike-yemen-taiz-6738556",
+          "publisher_type": "news"
+        },
+        {
+          "name": "X Channel NewsAsia",
+          "url": "https://x.com/ChannelNewsAsia",
+          "publisher_type": "social"
+        },
+        {
+          "name": "Facebook Channel NewsAsia",
+          "url": "https://www.facebook.com/ChannelNewsAsia",
+          "publisher_type": "social"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 4,
+      "confidence": "reported_unconfirmed"
+    },
     {
       "id": "2026-12-27-sri-muda-tragedy-in-2021-a-stark-lesson-in-flood-risk-management-expert-says-after",
       "category": "malaysia",
@@ -22,36 +52,6 @@
       ],
       "importance": 3,
       "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-12-27-100-arrested-31-police-injured-in-israel-s-anti-government-riots",
-      "category": "world",
-      "headline": "100 arrested, 31 police injured in Israel's anti-government riots",
-      "summary": "Key points: \"We must take firm action against those who resort to violence, injure people and engage in dangerous incitement,\" said Prime Minister Gadi Eisenkot.",
-      "why_it_matters": "This is a global or regional development that may affect risk appetite, trade, energy, technology or geopolitics.",
-      "published_at": "2026-12-27T20:53:00+08:00",
-      "source_links": [
-        {
-          "name": "CNA Latest",
-          "url": "https://www.channelnewsasia.com/world/israel-protest-netanyahu-anti-government-6738291",
-          "publisher_type": "news"
-        },
-        {
-          "name": "X Channel NewsAsia",
-          "url": "https://x.com/ChannelNewsAsia",
-          "publisher_type": "social"
-        },
-        {
-          "name": "Facebook Channel NewsAsia",
-          "url": "https://www.facebook.com/ChannelNewsAsia",
-          "publisher_type": "social"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 4,
-      "confidence": "verified"
     },
     {
       "id": "2026-12-27-remember-the-four-malaysians-rescued-by-china-coast-guard-their-yacht-allegedly-ca",
@@ -225,6 +225,36 @@
           "name": "Malay Mail Money",
           "url": "https://www.malaymail.com/news/money/2026/12/27/sri-lanka-removes-import-duty-on-all-vehicle-batteries-from-jan-1-2027-not-just-ev-ones/248670",
           "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 4,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-12-27-nam-news-network-nnn-samsung-display-to-unveil-world-s-fastest-oled-monitor-panel-",
+      "category": "world",
+      "headline": "Nam News Network (NNN) - Samsung Display To Unveil World's Fastest OLED Monitor Panel At CES 2027 - Bernama",
+      "summary": "Key points: Nam News Network (NNN) - Samsung Display To Unveil World's Fastest OLED Monitor Panel At CES 2027 Bernama",
+      "why_it_matters": "This is a global or regional development that may affect risk appetite, trade, energy, technology or geopolitics.",
+      "published_at": "2026-12-27T18:46:33+08:00",
+      "source_links": [
+        {
+          "name": "BERNAMA via Google News",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1XWEh2Mi1Ed3dxdFZzbTNUQXA4dFpuQ3VYbWRIdmZWNVdpczc5R1hqLVI4STMyM1hkbndEOGtaekduZHpvakViQjdwZWc3TEVSd1cxWnZiLVpid3BzZ3c?oc=5",
+          "publisher_type": "news"
+        },
+        {
+          "name": "X BERNAMA",
+          "url": "https://x.com/bernamadotcom",
+          "publisher_type": "social"
+        },
+        {
+          "name": "Facebook BERNAMA",
+          "url": "https://www.facebook.com/BernamaTV",
+          "publisher_type": "social"
         }
       ],
       "topics": [
@@ -970,26 +1000,6 @@
       "confidence": "reported_unconfirmed"
     },
     {
-      "id": "2026-12-27-zelensky-warns-of-massive-new-year-attacks-as-russia-renews-assault-on-ukraine",
-      "category": "world",
-      "headline": "Zelensky warns of massive New Year attacks as Russia renews assault on Ukraine",
-      "summary": "Key points: Russia pounded Ukraine with missiles and drones “almost immediately” after a Christmas ceasefire ended, P...",
-      "why_it_matters": "This is a global or regional development that may affect risk appetite, trade, energy, technology or geopolitics.",
-      "published_at": "2026-12-27T10:09:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail World",
-          "url": "https://www.malaymail.com/news/world/2026/12/27/zelensky-warns-of-massive-new-year-attacks-as-russia-renews-assault-on-ukraine/248604",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 4,
-      "confidence": "reported_unconfirmed"
-    },
-    {
       "id": "2026-12-27-french-moroccan-rapper-maes-arrested-on-suspicion-of-ordering-murders",
       "category": "world",
       "headline": "French-Moroccan rapper Maes arrested on suspicion of ordering murders",
@@ -1000,6 +1010,26 @@
         {
           "name": "Malay Mail World",
           "url": "https://www.malaymail.com/news/world/2026/12/27/french-moroccan-rapper-maes-arrested-on-suspicion-of-ordering-murders/248602",
+          "publisher_type": "news"
+        }
+      ],
+      "topics": [
+        "latest update"
+      ],
+      "importance": 4,
+      "confidence": "reported_unconfirmed"
+    },
+    {
+      "id": "2026-12-27-zelensky-warns-of-massive-new-year-attacks-as-russia-renews-assault-on-ukraine",
+      "category": "world",
+      "headline": "Zelensky warns of massive New Year attacks as Russia renews assault on Ukraine",
+      "summary": "Key points: Russia pounded Ukraine with missiles and drones “almost immediately” after a Christmas ceasefire ended, P...",
+      "why_it_matters": "This is a global or regional development that may affect risk appetite, trade, energy, technology or geopolitics.",
+      "published_at": "2026-12-27T10:09:00+08:00",
+      "source_links": [
+        {
+          "name": "Malay Mail World",
+          "url": "https://www.malaymail.com/news/world/2026/12/27/zelensky-warns-of-massive-new-year-attacks-as-russia-renews-assault-on-ukraine/248604",
           "publisher_type": "news"
         }
       ],
@@ -1180,26 +1210,6 @@
         {
           "name": "Malay Mail Malaysia",
           "url": "https://www.malaymail.com/news/malaysia/2026/12/27/king-queen-send-condolences-to-family-of-soldier-found-dead-in-sungai-sedili/248589",
-          "publisher_type": "news"
-        }
-      ],
-      "topics": [
-        "latest update"
-      ],
-      "importance": 3,
-      "confidence": "reported_unconfirmed"
-    },
-    {
-      "id": "2026-12-27-danger-level-rain-warning-for-kuantan-severe-alert-for-dungun-kemaman-and-pekan",
-      "category": "malaysia",
-      "headline": "Danger-level rain warning for Kuantan, severe alert for Dungun, Kemaman and Pekan",
-      "summary": "Key points: KUALA LUMPUR, Dec 27 — The Malaysian Meteorological Department (MetMalaysia) has issued a danger-level continuous very h...",
-      "why_it_matters": "This is a Malaysia-focused development that can affect policy, public services, business conditions or local sentiment.",
-      "published_at": "2026-12-27T08:54:00+08:00",
-      "source_links": [
-        {
-          "name": "Malay Mail Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/27/danger-level-rain-warning-for-kuantan-severe-alert-for-dungun-kemaman-and-pekan/248587",
           "publisher_type": "news"
         }
       ],
